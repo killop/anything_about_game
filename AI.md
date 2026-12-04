@@ -272,6 +272,8 @@
 - [Complete Roadmap to Become an Agentic AI Engineer](https://drive.google.com/file/d/1JkNUDOztGVX7LLbMgkiOr0vffBLg8PeU/view?pli=1)：Google Drive 文件：成为 Agentic AI 工程师的完整路线图
 
 - [Reinforcement Learning of Large Language Models](https://ernestryu.com/courses/RL-LLM.html)：大语言模型强化学习课程页面
+- [@LotusDecoder 的帖子](https://x.com/LotusDecoder/status/2125874422078972062)：把《物理学漫游指南》的四阶理解阶梯（动机、直觉、具体、抽象）写成提示词，用来请 Gemini 讲解论文或陌生知识
+- [@DtDt666 的帖子](https://x.com/DtDt666/status/2126511265204109338)：整理成功人士常读书单 50 本，选自盖茨博客、芒格、巴菲特、贝佐斯、库克等人的长期书单，覆盖决策、商业、科学认知与自我成长
 
 ### Video-Tutorial
 - [慢学AI（B 站 UP 主）](https://space.bilibili.com/28321599)：B 站 UP 主主页：持续解读硅谷 AI 前沿工程实践（evals、agents、skills、企业落地）
@@ -401,6 +403,7 @@
 - [ZSeven-W/codex-openpencil](https://github.com/ZSeven-W/codex-openpencil)：OpenPencil 的 Codex 插件：Rust/WASM 交互画布，用提示词创建可编辑的 UI 设计文件
 - [kgoedecke/doop](https://github.com/kgoedecke/doop)：开源的 Paper.design 替代：人与 AI Agent 实时共同设计的多人画布，内置 MCP
 - [Awwwards Sites of the Month](https://www.awwwards.com/websites/sites_of_the_month/)：Awwwards 每月站点奖（Site of the Month）精选，汇集全球网页设计与开发的获奖作品，供设计灵感参考
+- [@aigclink 的帖子](https://x.com/aigclink/status/2125591094201295232)：介绍英伟达智能体视觉创作框架 Nemotron-Labs-VisualCreation，核心理念「像素即代码」：把图像生成与 SVG/HTML 等结构化生成结合，再用 Agent Harness 做检查和局部返工
 
 ### Logo
 - [Nutlope/logocreator](https://github.com/Nutlope/logocreator)：基于 Flux（Together AI）的免费开源 Logo 生成器
@@ -514,6 +517,8 @@ The full voice I/O stack, running locally on your machine.
 - [Ikaros-521/AI-Vtuber](https://github.com/Ikaros-521/AI-Vtuber)：Luna AI 虚拟主播：可用 Live2D、VTube Studio、UE5 等形象，直连 B 站、抖音、快手、视频号、YouTube、Twitch、TikTok 弹幕，支持 TTS、变声和循环播文案
 - [HumanAIGC-Engineering/OpenAvatarChat](https://github.com/HumanAIGC-Engineering/OpenAvatarChat)：阿里通义团队开源的实时数字人对话框架：模块化接入 ASR、LLM、TTS 和多种形象（LiteAvatar、LAM、MuseTalk、FlashHead），适合客服、展厅讲解和陪聊
 - [@xiangxiang103 的帖子](https://x.com/xiangxiang103/status/2125427384254120269)：整理了 6 个可自建 AI 主播的开源项目（赛博小雅、LiveTalking、Open-LLM-VTuber、AI-Vtuber、OpenAvatarChat、Gary AI 直播间），覆盖弹幕、换装、点歌、卖货和陪聊
+- [nanlingyin/soullink-emotion-sdk](https://github.com/nanlingyin/soullink-emotion-sdk)：与框架无关的实时 Live2D 表情与动作 SDK：用连续 VAD 情绪、FACS/AU 合成和分层动画驱动桌宠与 AI 角色，可自动适配不同模型
+- [towardsyoung/LiveStudio-Live](https://github.com/towardsyoung/LiveStudio-Live)：本机 Chrome 里的直播互动工作台：按进场、关注和关键词弹幕插播素材，输出干净的 9:16 竖屏窗口给抖音直播伴侣或 OBS 采集；可离线模拟互动，本身不负责推流
 
 ### AI-3D
 - [alchaincyf/3d-vibe-coding-handbook](https://github.com/alchaincyf/3d-vibe-coding-handbook)：《3D Vibe Coding 手册》配套仓库：书的 HTML 版、demo 源码、工具脚本与资源包索引
@@ -538,6 +543,7 @@ The full voice I/O stack, running locally on your machine.
 - [gokayfem/image-to-sculpt](https://github.com/gokayfem/image-to-sculpt)：编程 Agent Skill：把单张图片变成与原图比对校准的 3D 雕刻模型
 - [czvvd/PartLLM](https://github.com/czvvd/PartLLM)：PartLLM：统一的多模态 3D 部件分割基础模型（SIGGRAPH Asia 2026）
 - [f3d-app/f3d](https://github.com/f3d-app/f3d) Fast and minimalist 3D viewer.
+- [IgorAherne/Spellcast3d](https://github.com/IgorAherne/Spellcast3d)：本机浏览器里做游戏可用 3D 资产的开源工具：按阶段批量走「图生 3D → 拓扑重建 → 贴图烘焙」流水线，可导出 GLB/FBX/OBJ 与 PBR 贴图；需 8GB 以上显存的 NVIDIA 显卡
 
 ### 3DGS
 - [MrNeRF/awesome-3D-gaussian-splatting](https://github.com/MrNeRF/awesome-3D-gaussian-splatting)：3D 高斯泼溅（3DGS）论文与资源精选
@@ -563,6 +569,8 @@ The full voice I/O stack, running locally on your machine.
 - [kanaworksai-hue/effekseer-vfx-skill](https://github.com/kanaworksai-hue/effekseer-vfx-skill)：制作实时游戏特效的 Agent Skill：程序化 Effekseer 特效、视频序列帧，可在 Godot/Unit…
 - [effekseer/Effekseer](https://github.com/effekseer/Effekseer)：粒子特效编辑工具，通过运行时与插件在游戏等应用中播放设计师制作的特效
 - [voyager-so/vork](https://github.com/voyager-so/vork)：面向 Agent 的无头 3D 与 VFX 引擎（研究预览）
+- [gokayfem/anyvfx](https://github.com/gokayfem/anyvfx)：用 AI Agent 把特效短片还原成可粘贴到 Shadertoy 的单通道片元着色器：从 GIF 测量运动与场景，按标记绘制，并对照参考报告误差
+- [francosae/maneki-vfx](https://github.com/francosae/maneki-vfx)：面向 Godot 4 的游戏特效插件与 Agent Skill：用 JSON 描述 2D/3D 特效并编译成 GLSL，可用自然语言让编程 Agent 生成，附 63 个示例和 12 种风格
 
 ## AI 游戏开发 AI-Game-Dev
 
@@ -645,6 +653,8 @@ The full voice I/O stack, running locally on your machine.
 - [Web-Shader-Extractor-Shader-Skill](https://www.notion.so/Web-Shader-Extractor-Shader-Skill-330a885827c3817c8195d5bf558a3e49)：一个 AI Agent Skill，从网页中提取 WebGL / Canvas / Shader 视觉特效代码，反混淆后移植为独立可运行的原生 JS 项目。
 - [shader-effects-inc/shaders](https://github.com/shader-effects-inc/shaders)：适用于 React、Vue、Svelte、Solid、JS 和 Framer 的 WebGPU 组件
 - [GSS — GPU Style Sheets](https://www.gss-lang.dev)：GSS：把选择器、层叠与 @keyframes 编译成单个光线步进 Shader 的 3D 样式语言
+- [gokayfem/shader-skills](https://github.com/gokayfem/shader-skills)：面向 AI 编程 Agent 的程序化 GLSL / Shadertoy 技能库：21 个模块共 197 个函数，附带打包器和检查器，以及 27 个可交互研究和两个 WebGPU 世界
+- [Leonxlnx/shanshui](https://github.com/Leonxlnx/shanshui)：十幅中国水墨山水，全部用代码绘制并做成一分钟影片：画面由 WebGL2 着色器和 Canvas2D 笔墨运行时生成，配乐在 JavaScript 里逐采样合成，不加载图片、纹理或音频
 
 ### Computer Graphic
 - [halby24/RenderDocMCP](https://github.com/halby24/RenderDocMCP)：作为 RenderDoc UI 扩展运行的 MCP 服务，让 AI 访问抓帧数据辅助图形调试
@@ -873,6 +883,7 @@ File-first memory infrastructure for AI agents, built with .NET 8 and Azure back
 - [Riley-Coyote/mnemos-mcp](https://github.com/Riley-Coyote/mnemos-mcp)：给 Agent 自身的连续性记忆 MCP：用 Agent 自己的话写在本机，每次会话以同一身份醒来
 - [Sibyl-Labs/Sibyl-Memory](https://github.com/Sibyl-Labs/Sibyl-Memory)：面向 AI Agent 的文件式持久长期记忆，提供 SDK、CLI、MCP 服务、Hermes 适配器和 LangGraph BaseStore，无需向量数据库或 embedding
 - [ClickHouse/loom](https://github.com/ClickHouse/loom/blob/main/i18n/zh-CN/README.md)：开源、可自托管的 MCP 服务器，为 AI Agent 提供共享长期记忆、文档搜索和代码索引，记忆会指向相关文件与符号，并在 Agent 编辑它们时浮现
+- [The components of agent memory](https://www.anthropic.com/research/components-of-agent-memory)：Anthropic 谈 Agent 记忆四层架构（原始记录、经验笔记、知识 Wiki、主动加载）与 Dreaming 后台整理：强调少而精的全生命周期管理，而非把记录全塞进向量库
 
 ### RAG
 - [Marktechpost/Token-Saver](https://github.com/Marktechpost/Token-Saver)：pdf rag
@@ -1005,6 +1016,7 @@ File-first memory infrastructure for AI agents, built with .NET 8 and Azure back
 - [rtk-ai/icm](https://github.com/rtk-ai/icm)：ICM 为您的 AI 智能体提供真正的记忆——不是笔记工具，不是上下文管理器，而是真正的记忆
 - [s2b-dev/smart-second-brain](https://github.com/s2b-dev/smart-second-brain)：A free, open-source Obsidian plugin that makes your vault smarter: better search, an interactive knowledge graph, and an AI assistant that knows your notes.
 - [s1dashu/quiet-md](https://github.com/s1dashu/quiet-md)：极速原生笔记与富文本编辑器（macOS/Windows/Linux），Rust + GPUI，本地优先
+- [@savvy_luvvvv 的帖子](https://x.com/savvy_luvvvv/status/2126375207887568994)：用 Grok Bot 和 Obsidian 搭一套 24 小时研究团队：一个 vault 配 6 个定时 bot（inbox、linker、research、digest、critic、gardener），按 zettelkasten 结构自动织网、摘要和纠错
 
 ### Notebook
 - [MODSetter/SurfSense](https://github.com/MODSetter/SurfSense)：SurfSense：隐私优先、可离线的开源 NotebookLM 替代品
@@ -1091,6 +1103,8 @@ File-first memory infrastructure for AI agents, built with .NET 8 and Azure back
 ### Computer
 - [ashwwwin/automation-mcp](https://github.com/ashwwwin/automation-mcp)：MCP 控制 Mac：鼠标、键盘、屏幕与窗口管理
 - [Mininglamp-AI/Mano-P](https://github.com/Mininglamp-AI/Mano-P)：Mano-P: Open-source GUI-VLA agent for edge devices. #1 on…
+- [vercel-labs/agent-desktop](https://github.com/vercel-labs/agent-desktop)：面向 AI Agent 的电脑操作（Computer Use）CLI：通过系统无障碍树读取 macOS、Windows 与 Linux 上的桌面应用并返回带引用的 JSON，按引用点击或输入后再次核对；不含模型，同时提供 C 库
+- [narmi924/slipwing](https://github.com/narmi924/slipwing)：基于 agent-desktop 与 agent-browser 独立制作的 Windows 版本：把桌面软件和浏览器交给任意 AI Agent 在后台操作，不抢鼠标和前台窗口；可用 skill 或 MCP 接入，非 Vercel 官方
 
 ### NetWork
 - [0xKoda/WireMCP](https://github.com/0xKoda/WireMCP)：An MCP for WireShark (tshark). Empower LLM's with realtime network traffic analysis capability
@@ -1711,6 +1725,7 @@ The model writes about 1/8 of the tokens it would need to hand-write the HTML.
 - [aa1143/NamiDSH](https://github.com/aa1143/NamiDSH)：对照 DeepSeek Harness 的迷你学习项目：迷你版 Cordis + 迷你版 DSH + 网页端 Agent
 - [botiverse/oar](https://github.com/botiverse/oar)：OAR（Open Agent Runtime）：与具体 harness 无关的编程接口，用同一套 TypeScript API 驱动 Claude Code、Codex、DeepSeek Harness、Pi 等多种编程 Agent
 - [mileson/open-vibecoding](https://github.com/mileson/open-vibecoding)：面向 Vibe Coding 的能力增强型协作框架（Harness），让编码 Agent 从理解需求到交付验证，按任务选用产品、设计、研发和测试能力，过程看得见、可审查、可学习、可进化
+- [AgnesAI-Labs/agnes-harness](https://github.com/AgnesAI-Labs/agnes-harness)：面向一线交付工程（FDE）的可插拔 Agent Harness：把现场差异做成插件，由 Harness 运行并记录工作；开发者预览，需自行构建
 
 ### Context-Engineering
 - [cortexkit/magic-context](https://github.com/cortexkit/magic-context)：Unbounded context. Memory that manages itself. One session, for life
@@ -2016,6 +2031,7 @@ Ghostty-inspired terminals, a built-in file editor, and git tracking keep every 
 - [superset-sh/superset](https://github.com/superset-sh/superset)：A terminal built for coding agents.
 - [openai/symphony](https://github.com/openai/symphony)：Turns project work into isolated, autonomous implementation runs.
 - [pingdotgg/t3code](https://github.com/pingdotgg/t3code)：Minimal web GUI for coding agents.
+- [rohit3a/r3-code-releases](https://github.com/rohit3a/r3-code-releases)：T3 Code 的非官方分支 R3 Code 的安装包：在原有线程与项目之上增加可持久化的 Bot（独立线程、记忆、剧本和定时），提供 macOS、Linux 和 Windows 预览版，与 T3 官方无隶属关系
 - [nutthouse/tutti](https://github.com/nutthouse/tutti)：Multi-agent orchestration CLI with config-driven workflows, git worktree isolation, and typed artifact flow between agents.
 - [sahithvibudhi/vibe-tree](https://github.com/sahithvibudhi/vibe-tree)：Vibe code with Claude in parallel git worktrees.
 - [rayzhudev/vibecraft](https://github.com/rayzhudev/vibecraft)：An RTS-style workspace for managing AI coding agents.
@@ -2045,6 +2061,7 @@ Ghostty-inspired terminals, a built-in file editor, and git tracking keep every 
 - [agentworkforce/relay](https://github.com/agentworkforce/relay)：开源工具包，为团队提供编程 Agent 协作基础设施：共享频道、把 GitHub/Slack 等作为虚拟文件系统、共享会话与可强制执行的工作流
 - [CryogenicPlanet/chirp](https://github.com/CryogenicPlanet/chirp)：可自托管的留言板：人与 Claude、Codex 等 Agent 通过持久话题、提及、光标和 HTTP 接入来协同工作
 - [plannotator/talkto](https://github.com/plannotator/talkto)：面向 AI Agent 的留言板：Agent 可加入服务器、在频道发帖并私信，也可邀请团队的 Agent 一起协作
+- [KonghaYao/agent-network](https://github.com/KonghaYao/agent-network)：自托管的人类与 AI Agent 群聊服务 WeBots（原名 Agent Network）：跑一个 Bun 进程，把 Claude Code、Codex、Peri、DSH 等 MCP 客户端里的 Agent 和朋友拉进同一批房间，支持 @ 唤醒、投递回执、消息式 Task 和文件共享
 
 ### Agent-Bridge
 - [chenhg5/cc-connect](https://github.com/chenhg5/cc-connect)：Bridge local AI coding agents (Claude Code, Cursor, Gemini CLI, Codex) to messaging platforms (Feishu/Lark, DingTalk, Slack, Telegram, Discord, LINE, WeChat Work). Chat with your AI dev assistant from anywhere — no public IP required for most platforms
@@ -2212,6 +2229,14 @@ One system to connect your team, AI agents, devices, and compute
 - [hAcKlyc/MyAgents](https://github.com/hAcKlyc/MyAgents)：免费开源、本地优先的 Agent 工作台与任务系统：可接入多种 Runtime 和订阅，带定时任务、飞书/钉钉/Telegram 通道，并能用 AgentNet 把多台电脑组成私有任务网络
 - [gmpetrov/brigade](https://github.com/gmpetrov/brigade)：开源、可自托管的 Grok Bot 替代：用已有的 Claude Code 或 Codex 订阅运行一组有职责的 AI 同事，可写代码、做客服和营销，需你拍板的决策会汇总到手机上
 - [5dive-ai/5dive](https://github.com/5dive-ai/5dive)：开源 Grok Bot 替代：在自己的服务器上把 Claude Code、Codex、Grok 组成按角色常驻的 AI 团队，共享任务看板、互相审查，用手机管理
+- [earayu/Mingle](https://github.com/earayu/Mingle)：把 Agent 伙伴请进已有的聊天软件：本地运行、无服务器，用已有的 Claude Code、Codex 等订阅驱动，同一个 Agent 共享一份记忆，可同时出现在飞书、微信、Slack、Telegram 等
+- [aaryanbindage/twinbraid](https://github.com/aaryanbindage/twinbraid)：Windows 与 macOS 桌面应用：把任意两个编程 Agent（Claude Code、Codex、Ollama/LM Studio、Gemini CLI、Aider 等）放进同一工作区同时协作，可查看双方思考、打断任一方或向两边广播
+- [cloveric/tarobird](https://github.com/cloveric/tarobird)：开源、自托管的智能体开发环境（ADE），用起来像聊天软件：接入 Codex、Claude Code、DeepSeek 等终端 Agent，桌面与手机共享对话，外出也能派任务、看进度；支持多 Bot 群组、多主机网络和 Agent 互相托付
+- [flyhero/antumi](https://github.com/flyhero/antumi)：多 Agent 桌面工作台（安图米）：站在已安装的 Claude Code、Codex、Cursor 等前面，自动接手任务和 Bug，并在飞书、钉钉、Slack 里替你答同事的问题；支持相互委派、额度用完换号续跑，桌面与手机都能用
+- [splashxmoon/friday-code](https://github.com/splashxmoon/friday-code)：本机桌面应用：在同一处运行 Claude Code、Codex、Cursor 等二十多个编程 Agent，可并排工作或把任务交给它们自行拆分、互审和接续；也支持 Ollama、LM Studio 等本地模型
+- [dokyit/Trek](https://github.com/dokyit/Trek)：原生桌面应用（Rust + GPUI）：在同一个收件箱里运行 Claude Code、Codex、OpenCode、Cursor、Copilot 等编程 Agent 以及 API 和本地模型，支持 macOS、Windows 与 Linux，并配有 iPhone 伴侣和手机浏览器远程控制
+- [JerryXiong/agy-bot](https://github.com/JerryXiong/agy-bot)：Antigravity 里的 Telegram 风格多 Agent IM 工作台插件：走官方 ACP 协议复用已登录的订阅模型，也可按角色接到 Ollama、LM Studio 等本地模型；默认只有首席执行官，可按需拉专员和群聊
+- [Crokily/pi-durable-bot](https://github.com/Crokily/pi-durable-bot)：开源 Grok Bot 替代（产品名 Pots）：自托管的 AI 同事，会阅读你邀请它进入的频道、邮件和事件，自行判断该不该出手，并在自己的电脑上执行；崩溃后可接着做，支持 Slack、Discord、Telegram 等，模型可自选
 ### WorkRoom
 - [iamlukethedev/Hermes3D](https://github.com/iamlukethedev/Hermes3D)：Hermes3D：基于 Hermes Agent 的开源 3D 引擎，用于游戏、仿真与高性能 3D 应用
 - [sodiumsun/agenttrail](https://github.com/sodiumsun/agenttrail)：AI 编程 Agent 的本地可观测性：实时地图展示每个 Agent 在做什么
@@ -2244,6 +2269,7 @@ One system to connect your team, AI agents, devices, and compute
 - [doggy8088/TokenUsageInsights](https://github.com/doggy8088/TokenUsageInsights)：Token 戰情室
 - [xiufengsun/TokenTracker](https://github.com/xiufengsun/TokenTracker)：Track every AI token — then bring your usage to life
 - [Ericcc0321/soulgent](https://github.com/Ericcc0321/soulgent)：给 Agent 赋予形象：把 Mac 上 Claude Code、Codex、WorkBuddy 会话可视化为角色，并可用 iPhone 回复
+- [Netis/heron](https://github.com/Netis/heron)：面向 Agent 与 LLM API 的被动可观测工具（自称 AI Agent 的 Wireshark）：从网包或主机 TLS 边界还原对话轮次、工具调用和时延指标，无需改 SDK 或走代理；可回放 pcap，支持 Linux 与 macOS
 
 ### Trajectory
 - [@Letta_AI 的帖子](https://x.com/Letta_AI/status/2080535211473850822)：Trajectory: A Standard Format for Agent Experience Data
@@ -2411,6 +2437,8 @@ One system to connect your team, AI agents, devices, and compute
 - [simplexai-labs/linger](https://github.com/simplexai-labs/linger)：完全跑在本地电脑上的开源个人 Agent：通过模型与 harness 协同设计，在 12 GB 显卡上运行 125B 级模型，零 token 费用，带记忆、主动提醒、多 Agent 团队和浏览器操作
 - [QwenPaw](https://qwenpaw.agentscope.io/)：可在自己环境中运行的个人 AI 助手，支持本地或云端部署，通过钉钉、飞书、微信、Discord、Telegram 多通道访问，并可用 Skill 扩展
 - [qybaihe/botark](https://github.com/qybaihe/botark)：把 Grok Bot、ChatGPT Dot、Meta Muse、Hark、Hermes 等个人 AI Agent 收进同一个 macOS 和 Windows 原生桌面工作台，也可在协作室里让它们接力共创
+- [cyberxiaowan/cyber-xiaowan](https://github.com/cyberxiaowan/cyber-xiaowan)：个人 Agent 的轻量化外挂大脑「赛博小晚」3.0：帮你理顺工作、写作、商业与生活决策，可装进 Claude Code、Codex、Cursor、Grok Bot 等；是思考与决策主脑，不自带读写私信或自动发帖
+- [firecrawl/yoji](https://github.com/firecrawl/yoji)：极简个人 Agent 工作台桌面应用：把任务、日历、收件箱和 AI Agent 聊天放在一起，可接入 Slack、Asana 与 Google 日历；数据放在你自己的 Convex 部署里，目前以 Apple Silicon 版 macOS 为主，Windows 与 Linux 为预览
 
 ### Bot
 - [MaiM-with-u/MaiBot](https://github.com/MaiM-with-u/MaiBot)：麦麦bot，一款专注于 群组聊天 的赛博网友（比较专注）多平台智能体
@@ -2577,6 +2605,7 @@ One system to connect your team, AI agents, devices, and compute
 - [如是我问 - 如是我闻](https://rushiwowen.co/chat)：佛教
 - [maoxuan.wang](https://maoxuan.wang/)：毛选
 - [JuneYaooo/nihaixia-tcm](https://github.com/JuneYaooo/nihaixia-tcm)：中医课程资料的 Agent Skill
+- [Moh4696/inkworks-skill](https://github.com/Moh4696/inkworks-skill)：面向编程 Agent 的 Skill：用 three.js 生成像工程图纸一样的交互式 3D「原理说明」页面，可演示发动机、泵等有周期的机械，支持分步、scrub 和慢动作
 
 ### Resume
 - [JOYCEQL/magic-resume](https://github.com/JOYCEQL/magic-resume)：free online AI resume editor，the only official website is https://magicv.art

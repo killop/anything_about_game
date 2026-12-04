@@ -1101,6 +1101,7 @@ Table of Contents
 - [fusion](https://www.blackmagicdesign.com/products/fusion)
 - [nuke](https://www.foundry.com/products/nuke)
 - [emberGen](https://jangafx.com/software/embergen/)
+- [vfx.lab](https://github.com/spellbound-labs/vfx.lab)：浏览器里的风格化 3D 特效绘制工具，面向游戏和动漫：沿路径绘制粒子、飘带和着色网格，用时间轴叠层，可一键套风格并导出视频、精灵图或效果文件
 ##### Course
 - https://study.163.com/course/introduction.htm?courseId=1002818014#/courseDetail?tab=1
 #### Material
@@ -2892,6 +2893,8 @@ A simple to use TCP and UDP networking library for .NET. Compatible with Unity
 ### GUI
 - https://github.com/DaveGreen-Games/ShapeEngine?
 - https://www.raylib.com/
+- [anomalyco/rune](https://github.com/anomalyco/rune)：原生 GPU 渲染的 Rust UI 框架，支持 macOS、Windows、Linux、iOS 和 Web：自带渲染、文本、布局与弹簧动画；应用可无头运行，供 Agent 导出 PNG、转储控件树并用脚本驱动
+- [Saboor-Hamedi/lumina](https://github.com/Saboor-Hamedi/lumina)：本地优先的桌面思考环境：纯文本 Markdown 与无限画布、AI Copilot 和真正的终端，基于 Tauri 2.0、Rust 与 React，无云锁定
 ### 2D Engines and Frameworks
 - [sbox-public](https://github.com/Facepunch/sbox-public)
 - [Ambient](https://github.com/AmbientRun/Ambient) The multiplayer game engine
@@ -3076,6 +3079,7 @@ A simple to use TCP and UDP networking library for .NET. Compatible with Unity
 - [rbfx](https://github.com/rokups/rbfx)
 - [WolfEngine](https://github.com/WolfEngine/Wolf.Engine) The Wolf is a comprehensive set of C/C++ open source libraries for realtime rendering, realtime streaming and game developing
 - [source-engine](https://github.com/nillerusr/source-engine) Modified source engine (2017) developed by valve and leaked in 2020. Not for commercial purporses
+- [ForgeAX/forgeax-engine](https://github.com/ForgeAX/forgeax-engine)：面向 AI Agent 的 TypeScript 游戏引擎：WebGPU 渲染、ECS、程序化资产和 CLI 工作流，可发布到 Web、微信小游戏、Steam 等平台
 
 ## Skinned-MeshRender
 - [skinned-mesh](https://assetstore.unity.com/packages/tools/animation/ica-skinned-mesh-283380)
@@ -4856,6 +4860,8 @@ Showing off the power of shader properties in Unity
 - [pcg-random](https://www.pcg-random.org/)
 - [Quasi_Random](https://github.com/DCFApixels/Quasi_Random)
 - [random-from-distributions](https://assetstore.unity.com/packages/tools/random-from-distributions-statistical-distributions-random-numbe-15873) c# unity-plugin 
+
+
 ## 高性能数据结构和算法
 - [Arithmetics](https://github.com/Lombiq/Arithmetics) Next-generation arithmetic implementations, improved floating point number types for .NET, written in C#. Includes the following number types:
 - [用C#将四元数压缩到32位](https://qiita.com/NightOwl/items/3c2d099ec034056f5018)
@@ -4935,8 +4941,7 @@ Showing off the power of shader properties in Unity
 - https://github.com/snozbot/FastString Alternative to StringBuilder class for Unity games, with minimal memory allocation and faster performance. 
 - https://github.com/MikePopoloski/StringFormatter Zero-allocation string formatting for .NET. 
 - [stringHelper](https://github.com/Dogwei/Swifter.Json/blob/db6c0be4fa2bfac5583d5bce7b475a2d618e7d74/Swifter.Core/Tools/String/StringHelper.cs) unsafe zero alloc string from [swifter](https://github.com/Dogwei/Swifter.Core)
-- [ZeroLog](https://github.com/Abc-Arbitrage/ZeroLog) ZeroLog is a zero-allocation .NET logging library
-- https://github.com/XenoAtom/XenoAtom.Logging
+
 - https://github.com/Misaka-Mikoto-Tech/MutableString
 - https://github.com/linkdotnet/StringBuilder
 - https://github.com/augustoproiete/NaturalStringExtensions
@@ -4944,7 +4949,7 @@ Showing off the power of shader properties in Unity
 - https://github.com/U8String/U8String
 - [DefaultInterpolatedStringHandler.cs](https://gist.github.com/Akeit0/0ac9a82ecbe952287bae694a10a7a7d0)
 - https://github.com/axuno/SmartFormat
-- https://github.com/kuronekoyang/UnsafeStringBuffer
+- https://github.com/kuronekoyang/FastString
 - https://github.com/Molth/StringPool
 - https://github.com/soenneker/soenneker.utils.pooledstringbuilders
  
@@ -4957,7 +4962,9 @@ Showing off the power of shader properties in Unity
 - https://github.com/Tencent/BqLog
 - https://gitee.com/netcasewqs/MiniLog
 - https://github.com/pamburus/hl
- 
+- [ZeroLog](https://github.com/Abc-Arbitrage/ZeroLog) ZeroLog is a zero-allocation .NET logging library
+- https://github.com/XenoAtom/XenoAtom.Logging
+  
 #### Collection
 * [NativeCollections](https://github.com/jacksondunstan/NativeCollections) - Native Collection Types for Unity https://jacksondunstan.com/articles/tag/native-collection
 * [EasyECS](https://github.com/ZHOURUIH/EasyECS) EasyECS 是一个面向 Unity/C# 的高性能数据容器方案。
@@ -5389,6 +5396,7 @@ Showing off the power of shader properties in Unity
 - https://github.com/Yuan-ManX/ai-game-development-tools
 - https://respawnstack.com
 - https://github.com/baponkar/zombie-ai
+- [GameWM](https://github.com/hebing-sjtu/GameWM)：面向下一代电子游戏的交互中心世界模型：引擎负责规则、状态和交互的精确计算，视频模型生成画面与交互细节；同一机制可呈现多种外观，含引擎协议和 5B 到 33B 模型族
 #### LLM-GAME-AI
 - https://github.com/KsanaDock/Microverse
 - [agentcore-ai-game-command-framework](https://assetstore.unity.com/packages/tools/generative-ai/agentcore-ai-game-command-framework-343114)

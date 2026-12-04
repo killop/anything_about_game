@@ -1,5 +1,196 @@
 # Changelog
 
+## 2026-12-03
+
+本批共 8 条 URL：新增 6 条（AI.md）；去重跳过 2 条。未新建分类。无失效链接。
+
+相对当前 HEAD（e67fd98，2026-11-25 17:50，Asia/Shanghai）仍未提交的是 AI.md、CHANGELOG.md、README.md；Quantification 无改动。自 2026-11-26 起的各日均在记录这些未提交改动。
+
+### 新增链接
+
+**AI-3D**
+- [IgorAherne/Spellcast3d](https://github.com/IgorAherne/Spellcast3d)：本机浏览器里做游戏可用 3D 资产的开源工具：按阶段批量走「图生 3D → 拓扑重建 → 贴图烘焙」流水线，可导出 GLB/FBX/OBJ 与 PBR 贴图；需 8GB 以上显存的 NVIDIA 显卡
+
+**Personal-Assistants**
+- [firecrawl/yoji](https://github.com/firecrawl/yoji)：极简个人 Agent 工作台桌面应用：把任务、日历、收件箱和 AI Agent 聊天放在一起，可接入 Slack、Asana 与 Google 日历；数据放在你自己的 Convex 部署里，目前以 Apple Silicon 版 macOS 为主，Windows 与 Linux 为预览
+
+**IM-Agent-Swarm && Control-Plane && Bot**
+- [JerryXiong/agy-bot](https://github.com/JerryXiong/agy-bot)：Antigravity 里的 Telegram 风格多 Agent IM 工作台插件：走官方 ACP 协议复用已登录的订阅模型，也可按角色接到 Ollama、LM Studio 等本地模型；默认只有首席执行官，可按需拉专员和群聊
+- [Crokily/pi-durable-bot](https://github.com/Crokily/pi-durable-bot)：开源 Grok Bot 替代（产品名 Pots）：自托管的 AI 同事，会阅读你邀请它进入的频道、邮件和事件，自行判断该不该出手，并在自己的电脑上执行；崩溃后可接着做，支持 Slack、Discord、Telegram 等，模型可自选
+
+**Agent-Inspector**
+- [Netis/heron](https://github.com/Netis/heron)：面向 Agent 与 LLM API 的被动可观测工具（自称 AI Agent 的 Wireshark）：从网包或主机 TLS 边界还原对话轮次、工具调用和时延指标，无需改 SDK 或走代理；可回放 pcap，支持 Linux 与 macOS
+
+**Digital-Human & Live2D**
+- [towardsyoung/LiveStudio-Live](https://github.com/towardsyoung/LiveStudio-Live)：本机 Chrome 里的直播互动工作台：按进场、关注和关键词弹幕插播素材，输出干净的 9:16 竖屏窗口给抖音直播伴侣或 OBS 采集；可离线模拟互动，本身不负责推流
+
+### 去重跳过
+
+- [sandbox-quantum/switch](https://github.com/sandbox-quantum/switch)：已在 AI.md「Agent2Agent」（agent-room 后）。
+- [KonghaYao/agent-network](https://github.com/KonghaYao/agent-network)：已在 AI.md「Agent2Agent」（talkto 后）。
+
+### 其他说明
+- 它与 AI.md 已有的 NVIDIA-NeMo/Switchyard 不是同一项目：后者是 LLM 流量代理。与 README 里已有的 KillzXGaming/Switch-Toolbox 也不是同一项目。
+- IgorAherne/Spellcast3d 与「AI-3D」已有的 gokayfem/image-to-sculpt 不是同一项目：后者是把单张图变成雕刻模型的编程 Agent Skill；前者是本机批量走完图生 3D、拓扑重建和贴图烘焙的游戏资产流水线。
+- 它与同分类已有的 hi3d-official/Hi3Dv1.0 也不是同一项目：后者是高分辨率 3D 几何细化，Spellcast3d 在造型阶段可选用它。
+- firecrawl/yoji 与「Extract-Data」已有的 firecrawl/pdf-inspector、firecrawl/anydoc 不是同一项目：后两者是同一组织的 PDF/文档解析库；yoji 是个人任务、日历、收件箱与 Agent 工作台。
+- 它与「Design」已有的 mendableai/open-lovable 也不是同一项目（同一公司的网站克隆工具）。与 README 里已有的 networkprotocol/yojimbo 也不是同一项目。
+- README.md「String」里相对 HEAD 将 https://github.com/kuronekoyang/UnsafeStringBuffer 换成了 https://github.com/kuronekoyang/FastString，不另计为今天的新增 URL。
+- JerryXiong/agy-bot 与同分类已有的 cloveric/tarobird、flyhero/antumi、splashxmoon/friday-code、dokyit/Trek 不是同一项目：前者是挂在 Antigravity 里的多 Agent IM 工作台插件，走官方 ACP，不是把 Claude Code、Codex 等收进独立桌面应用。
+- Netis/heron 与「Agent-Inspector」已有的 liaohch3/claude-tap、TokenRollAI/Inspector，以及「Evals」里的 langfuse/langfuse、「Computer」里的 0xKoda/WireMCP 不是同一项目：前两者是代理或离线解析 API 流量，langfuse 是需埋点的 LLM 观测平台，WireMCP 是给模型用的 Wireshark/tshark MCP；heron 从网包或 TLS 边界被动还原 Agent 对话，无需改 SDK。
+- Crokily/pi-durable-bot（Pots）与同分类已有的 5dive-ai/5dive、gmpetrov/brigade、davidondrej/superbot、leepokai/Codync、nuphos/nuphos 不是同一项目：虽同为开源 Grok Bot 替代，但 Pots 会阅读邀请它进入的频道和邮件并自行决定是否出手，崩溃后可续跑。
+- Moh4696/inkworks-skill 已从 AI.md「Teach」挪到「Knowledge-Learn」（JuneYaooo/nihaixia-tcm 后），不另计为新增。
+- towardsyoung/LiveStudio-Live 与「Digital-Human & Live2D」已有的 garycaogan/gary-ai-live-avatar、cyber-xiaoya/cyber-xiaoya-live、Ikaros-521/AI-Vtuber 不是同一项目：后三者是数字人或虚拟主播系统；前者是按进场、关注和弹幕插播素材的本机直播工作台，本身不生成数字人、也不负责推流。
+
+## 2026-12-02
+
+本批无新增 URL。以下为位置调整，不另计为新增。未新建分类。
+
+### 其他说明
+- Moh4696/inkworks-skill 已从 AI.md「Skill」挪到「Teach」，不另计为新增。
+- @aigclink 的帖子已在 AI.md「Design」（Awwwards 后），本次确认位置未改；未搬到 README.md「Design」。
+- Saboor-Hamedi/lumina 已从 AI.md「Doc & Obsidian」挪到 README.md「GUI」（anomalyco/rune 后），不另计为新增。与已有的 LumixEngine 不是同一项目。
+- anomalyco/rune 已在 README.md「GUI」（raylib 后），本次确认位置未改。
+
+## 2026-11-30
+
+本批共 24 条 URL：新增 23 条（AI.md 21 条、README.md 2 条）；去重跳过 1 条。未新建分类。无失效链接。
+
+### 新增链接
+
+**Shader**
+- [gokayfem/shader-skills](https://github.com/gokayfem/shader-skills)：面向 AI 编程 Agent 的程序化 GLSL / Shadertoy 技能库：21 个模块共 197 个函数，附带打包器和检查器，以及 27 个可交互研究和两个 WebGPU 世界
+- [Leonxlnx/shanshui](https://github.com/Leonxlnx/shanshui)：十幅中国水墨山水，全部用代码绘制并做成一分钟影片：画面由 WebGL2 着色器和 Canvas2D 笔墨运行时生成，配乐在 JavaScript 里逐采样合成，不加载图片、纹理或音频
+
+**Agent2Agent**
+- [KonghaYao/agent-network](https://github.com/KonghaYao/agent-network)：自托管的人类与 AI Agent 群聊服务 WeBots（原名 Agent Network）：跑一个 Bun 进程，把 Claude Code、Codex、Peri、DSH 等 MCP 客户端里的 Agent 和朋友拉进同一批房间，支持 @ 唤醒、投递回执、消息式 Task 和文件共享
+
+**IM-Agent-Swarm && Control-Plane && Bot**
+- [cloveric/tarobird](https://github.com/cloveric/tarobird)：开源、自托管的智能体开发环境（ADE），用起来像聊天软件：接入 Codex、Claude Code、DeepSeek 等终端 Agent，桌面与手机共享对话，外出也能派任务、看进度；支持多 Bot 群组、多主机网络和 Agent 互相托付
+- [flyhero/antumi](https://github.com/flyhero/antumi)：多 Agent 桌面工作台（安图米）：站在已安装的 Claude Code、Codex、Cursor 等前面，自动接手任务和 Bug，并在飞书、钉钉、Slack 里替你答同事的问题；支持相互委派、额度用完换号续跑，桌面与手机都能用
+- [splashxmoon/friday-code](https://github.com/splashxmoon/friday-code)：本机桌面应用：在同一处运行 Claude Code、Codex、Cursor 等二十多个编程 Agent，可并排工作或把任务交给它们自行拆分、互审和接续；也支持 Ollama、LM Studio 等本地模型
+- [dokyit/Trek](https://github.com/dokyit/Trek)：原生桌面应用（Rust + GPUI）：在同一个收件箱里运行 Claude Code、Codex、OpenCode、Cursor、Copilot 等编程 Agent 以及 API 和本地模型，支持 macOS、Windows 与 Linux，并配有 iPhone 伴侣和手机浏览器远程控制
+
+**VFX**
+- [francosae/maneki-vfx](https://github.com/francosae/maneki-vfx)：面向 Godot 4 的游戏特效插件与 Agent Skill：用 JSON 描述 2D/3D 特效并编译成 GLSL，可用自然语言让编程 Agent 生成，附 63 个示例和 12 种风格
+
+**Computer**
+- [vercel-labs/agent-desktop](https://github.com/vercel-labs/agent-desktop)：面向 AI Agent 的电脑操作（Computer Use）CLI：通过系统无障碍树读取 macOS、Windows 与 Linux 上的桌面应用并返回带引用的 JSON，按引用点击或输入后再次核对；不含模型，同时提供 C 库
+- [narmi924/slipwing](https://github.com/narmi924/slipwing)：基于 agent-desktop 与 agent-browser 独立制作的 Windows 版本：把桌面软件和浏览器交给任意 AI Agent 在后台操作，不抢鼠标和前台窗口；可用 skill 或 MCP 接入，非 Vercel 官方
+
+**Skill**
+- [Moh4696/inkworks-skill](https://github.com/Moh4696/inkworks-skill)：面向编程 Agent 的 Skill：用 three.js 生成像工程图纸一样的交互式 3D「原理说明」页面，可演示发动机、泵等有周期的机械，支持分步、scrub 和慢动作
+
+**Design**
+- [@aigclink 的帖子](https://x.com/aigclink/status/2125591094201295232)：介绍英伟达智能体视觉创作框架 Nemotron-Labs-VisualCreation，核心理念「像素即代码」：把图像生成与 SVG/HTML 等结构化生成结合，再用 Agent Harness 做检查和局部返工
+
+**Harness**
+- [AgnesAI-Labs/agnes-harness](https://github.com/AgnesAI-Labs/agnes-harness)：面向一线交付工程（FDE）的可插拔 Agent Harness：把现场差异做成插件，由 Harness 运行并记录工作；开发者预览，需自行构建
+
+**Memory**
+- [The components of agent memory](https://www.anthropic.com/research/components-of-agent-memory)：Anthropic 谈 Agent 记忆四层架构（原始记录、经验笔记、知识 Wiki、主动加载）与 Dreaming 后台整理：强调少而精的全生命周期管理，而非把记录全塞进向量库
+
+**Doc & Obsidian**
+- [Saboor-Hamedi/lumina](https://github.com/Saboor-Hamedi/lumina)：本地优先的桌面思考环境：纯文本 Markdown 与无限画布、AI Copilot 和真正的终端，基于 Tauri 2.0、Rust 与 React，无云锁定
+- [@savvy_luvvvv 的帖子](https://x.com/savvy_luvvvv/status/2126375207887568994)：用 Grok Bot 和 Obsidian 搭一套 24 小时研究团队：一个 vault 配 6 个定时 bot（inbox、linker、research、digest、critic、gardener），按 zettelkasten 结构自动织网、摘要和纠错
+
+**Books & Courses**
+- [@LotusDecoder 的帖子](https://x.com/LotusDecoder/status/2125874422078972062)：把《物理学漫游指南》的四阶理解阶梯（动机、直觉、具体、抽象）写成提示词，用来请 Gemini 讲解论文或陌生知识
+- [@DtDt666 的帖子](https://x.com/DtDt666/status/2126511265204109338)：整理成功人士常读书单 50 本，选自盖茨博客、芒格、巴菲特、贝佐斯、库克等人的长期书单，覆盖决策、商业、科学认知与自我成长
+
+**Parallel Agent Runners**
+- [rohit3a/r3-code-releases](https://github.com/rohit3a/r3-code-releases)：T3 Code 的非官方分支 R3 Code 的安装包：在原有线程与项目之上增加可持久化的 Bot（独立线程、记忆、剧本和定时），提供 macOS、Linux 和 Windows 预览版，与 T3 官方无隶属关系
+
+**Personal-Assistants**
+- [cyberxiaowan/cyber-xiaowan](https://github.com/cyberxiaowan/cyber-xiaowan)：个人 Agent 的轻量化外挂大脑「赛博小晚」3.0：帮你理顺工作、写作、商业与生活决策，可装进 Claude Code、Codex、Cursor、Grok Bot 等；是思考与决策主脑，不自带读写私信或自动发帖
+
+**Digital-Human & Live2D**
+- [nanlingyin/soullink-emotion-sdk](https://github.com/nanlingyin/soullink-emotion-sdk)：与框架无关的实时 Live2D 表情与动作 SDK：用连续 VAD 情绪、FACS/AU 合成和分层动画驱动桌宠与 AI 角色，可自动适配不同模型
+
+**3D Engines and Frameworks**（README.md）
+- [ForgeAX/forgeax-engine](https://github.com/ForgeAX/forgeax-engine)：面向 AI Agent 的 TypeScript 游戏引擎：WebGPU 渲染、ECS、程序化资产和 CLI 工作流，可发布到 Web、微信小游戏、Steam 等平台
+
+**GUI**（README.md）
+- [anomalyco/rune](https://github.com/anomalyco/rune)：原生 GPU 渲染的 Rust UI 框架，支持 macOS、Windows、Linux、iOS 和 Web：自带渲染、文本、布局与弹簧动画；应用可无头运行，供 Agent 导出 PNG、转储控件树并用脚本驱动
+
+### 去重跳过
+
+- [vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser)：已在 AI.md「WebFetch & Browser」。
+
+### 失效链接
+
+无。
+
+### 其他说明
+
+- gokayfem/shader-skills 已从 VFX 挪到「Shader」，不另计为新增。
+- gokayfem/shader-skills 与「VFX」已有的 gokayfem/anyvfx 不是同一项目：前者是给编程 Agent 用的程序化 GLSL 技能库与打包器，后者用它把特效 GIF 还原成 Shadertoy 着色器。同一作者的 gokayfem/image-to-sculpt 已在「AI-3D」。
+- Leonxlnx/shanshui 与 AI.md「WebGL」已有的 Leonxlnx/open-water 不是同一项目：后者是同一作者的纯 WebGL2 物理实时海洋。
+- aaryanbindage/twinbraid 已从 Parallel Agent Runners 挪到「IM-Agent-Swarm && Control-Plane && Bot」，不另计为新增。
+- earayu/Mingle 已在「IM-Agent-Swarm && Control-Plane && Bot」（此前已从 Personal-Assistants 挪入），本次确认位置未改。
+- KonghaYao/agent-network（产品名 WeBots）与「Coding-Agent」已有的 konghayao/peri 不是同一项目：后者是同一作者的 Rust 编程 Agent。
+- 它与「IM-Agent-Swarm && Control-Plane && Bot」里 hAcKlyc/MyAgents 提到的 AgentNet 也不是同一项目：后者是把多台电脑组成私有任务网络的功能。
+- KonghaYao/agent-network 已从 IM-Agent-Swarm && Control-Plane && Bot 挪到「Agent2Agent」，不另计为新增。
+- francosae/maneki-vfx 与「VFX」已有的 kanaworksai-hue/effekseer-vfx-skill 不是同一项目：后者是用 Agent Skill 做程序化 Effekseer 特效并在 Godot/Unity 播放；前者是用 JSON 描述特效并编译成 Godot 4 GLSL 的插件与 Agent Skill。
+- 它与「VFX」已有的 gokayfem/anyvfx 也不是同一项目：后者是把特效 GIF 还原成 Shadertoy 着色器。README「Effect」里的 Effekseer、vfx.lab 是特效编辑器，也不是同一项目。
+- vercel-labs/agent-desktop 与「WebFetch & Browser」已有的 vercel-labs/agent-browser 不是同一项目：后者是浏览器自动化 CLI，前者是通过无障碍树操作桌面应用的 Computer Use CLI，二者配套。
+- narmi924/slipwing 是基于这两个项目独立制作的 Windows 版本（非 Vercel 官方，也不是同一项目）：把桌面软件和浏览器交给 Agent 在后台操作，不抢鼠标。
+- flyhero/antumi（安图米）与同分类已有的 cloveric/tarobird、5dive-ai/5dive、hAcKlyc/MyAgents、earayu/Mingle 不是同一项目：前者是多 Agent 桌面工作台，用已装的终端 Agent 自动接手任务和 Bug、在飞书钉钉 Slack 答疑，并在额度用完后换号续跑。
+- @MuRong97358 的帖子是对 Anthropic 文章《The components of agent memory》的中文长文转述，本条按原文收录，不另计该 X 帖。AI.md「Memory」里已有 [@leo_xiaolei 的帖子](https://x.com/leo_xiaolei/status/2120190829864301000) 也谈到 Claude 记忆架构，不是同一条目。
+- @aigclink 的帖子介绍 Nemotron-Labs-VisualCreation。官方目前放出的是图像模型 [nvidia/Nemotron-Labs-Image-30B-A3B](https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B) 与论文 [arXiv:2611.31358](https://arxiv.org/abs/2611.31358)；Harness 与 VisionCode 尚待法律过审后发布，故未改链到第三方镜像仓库。
+- Saboor-Hamedi/lumina 与 README 里已有的 nem0/LumixEngine 不是同一项目：后者是 C++ 游戏引擎。
+- anomalyco/rune 与 README 里已有的 [rune-rs/rune](https://github.com/rune-rs/rune/) 不是同一项目：后者是嵌入式脚本语言。
+- rohit3a/r3-code-releases 与「Parallel Agent Runners」已有的 pingdotgg/t3code 不是同一项目：前者是 T3 Code 的非官方分支安装包，增加了可持久化 Bot，与 T3 官方无隶属关系。
+- splashxmoon/friday-code、dokyit/Trek 与同分类已有的 flyhero/antumi、cloveric/tarobird 不是同一项目：都是把多个编程 Agent 收进一个本机工作台，但产品与作者不同。
+- cyberxiaowan/cyber-xiaowan 与同一作者的 cyberxiaowan/xiaowan-wechat-layout-skill（公众号与长图文排版，本仓库尚未收录）不是同一项目。
+
+## 2026-11-27
+
+本批共 3 条 URL：新增 3 条（AI.md）；未新建分类。无失效链接。
+
+### 新增链接
+
+**VFX**
+- [gokayfem/anyvfx](https://github.com/gokayfem/anyvfx)：用 AI Agent 把特效短片还原成可粘贴到 Shadertoy 的单通道片元着色器：从 GIF 测量运动与场景，按标记绘制，并对照参考报告误差
+
+**IM-Agent-Swarm && Control-Plane && Bot**
+- [earayu/Mingle](https://github.com/earayu/Mingle)：把 Agent 伙伴请进已有的聊天软件：本地运行、无服务器，用已有的 Claude Code、Codex 等订阅驱动，同一个 Agent 共享一份记忆，可同时出现在飞书、微信、Slack、Telegram 等
+- [aaryanbindage/twinbraid](https://github.com/aaryanbindage/twinbraid)：Windows 与 macOS 桌面应用：把任意两个编程 Agent（Claude Code、Codex、Ollama/LM Studio、Gemini CLI、Aider 等）放进同一工作区同时协作，可查看双方思考、打断任一方或向两边广播
+
+### 去重跳过
+
+无。
+
+### 失效链接
+
+无。
+
+### 其他说明
+
+- gokayfem/anyvfx 与 AI.md「AI-3D」已有的 gokayfem/image-to-sculpt 不是同一项目：后者是同一作者把单图做成 3D 雕刻的 Skill。
+- earayu/Mingle 已从 Personal-Assistants 挪到「IM-Agent-Swarm && Control-Plane && Bot」，不另计为新增。
+- aaryanbindage/twinbraid 已从 Parallel Agent Runners 挪到「IM-Agent-Swarm && Control-Plane && Bot」，不另计为新增。
+
+## 2026-11-26
+
+本批共 2 条 URL：新增 2 条（README.md）；未新建分类。无失效链接。
+
+### 新增链接
+
+**Game-Design-Tool · Effect**
+- [vfx.lab](https://github.com/spellbound-labs/vfx.lab)：浏览器里的风格化 3D 特效绘制工具，面向游戏和动漫：沿路径绘制粒子、飘带和着色网格，用时间轴叠层，可一键套风格并导出视频、精灵图或效果文件
+
+**GamePlay · GameAI**
+- [GameWM](https://github.com/hebing-sjtu/GameWM)：面向下一代电子游戏的交互中心世界模型：引擎负责规则、状态和交互的精确计算，视频模型生成画面与交互细节；同一机制可呈现多种外观，含引擎协议和 5B 到 33B 模型族
+
+### 去重跳过
+
+无。
+
+### 失效链接
+
+无。
+
 ## 2026-11-25
 
 本批共 8 条用户 URL（含此前 1 条帖子及其列出的 6 个开源项目）：新增 9 条（帖子本身、尚未收录的 2 个仓库，以及本批 6 个仓库），跳过 5 条已有链接（其中 1 条为已有仓库更名）；未新建分类。无失效链接。
