@@ -612,6 +612,7 @@ The full voice I/O stack, running locally on your machine.
 - [Hugo-Dz/spritefusion-pixel-snapper](https://github.com/Hugo-Dz/spritefusion-pixel-snapper)：把 AI 生成的凌乱像素画对齐到完美网格的工具
 - [systemchester/FrameRonin](https://github.com/systemchester/FrameRonin)：视频转序列帧 · 抠图
 - [gary149/h3-game-sprites](https://github.com/gary149/h3-game-sprites)：Agent Skill：把 AI 生成视频转成 2D 游戏精灵表（以 MiniMax H3 为演员）
+- [VfxSmith](https://vfxsmith.com/)：面向 2D 游戏的 AI 像素特效工作室与远程 MCP 服务（`https://vfxsmith.com/mcp` + 官方 Skill）：内置 245 个 MIT 开源像素特效免费在线编辑，支持对话式 AI 生成与分层微调动画，导出透明 PNG 精灵表+JSON、GIF 及 Godot 4 / Unity 2D 工程包
 
 ### Unity
 - [MosaicXR-AI/mosaic-bridge](https://github.com/MosaicXR-AI/mosaic-bridge)：Unity Editor MCP plugin — AI agents drive Unity via Model Context Protocol. Apache 2.0, ~290 domain-specialized tools including procedural generation, simulation, physics, rendering, and AI behavior from published research papers.
