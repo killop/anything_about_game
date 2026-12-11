@@ -1663,6 +1663,7 @@ Table of Contents
 - https://github.com/Gaurav-Gosain/tuios
 - https://clig.onev.dev/
 - https://wezterm.org/
+- [Rabbit Developer Console](https://github.com/Lost-Rabbit-Digital/lrd_developer_console) godot-plugin, in-game developer console
 
 ## Scenes
 #### Terrain
@@ -1689,6 +1690,7 @@ Table of Contents
 - https://github.com/JuniorDjjr/Unity-Procedural-Stochastic-Texture-Terrain-Shader
 - https://github.com/staggartcreations/UnityTerrainLayerSampler
 - https://github.com/roundyyy/Fast-Terrain-To-Mesh-Coverter
+- [LRD Living World Bundle](https://lost-rabbit-digital.itch.io/lrd-living-world-bundle) GodotPlugin (paid): streamed open-world terrain, 11 biomes, 54 animal species
 ##### Unity-Tool
 - [PrefabPainter](https://github.com/Roland09/PrefabPainter) github
 - [prefab-brush](https://assetstore.unity.com/packages/tools/utilities/prefab-brush-44846) unity-plugin
@@ -5397,6 +5399,7 @@ Showing off the power of shader properties in Unity
 - https://respawnstack.com
 - https://github.com/baponkar/zombie-ai
 - [GameWM](https://github.com/hebing-sjtu/GameWM)：面向下一代电子游戏的交互中心世界模型：引擎负责规则、状态和交互的精确计算，视频模型生成画面与交互细节；同一机制可呈现多种外观，含引擎协议和 5B 到 33B 模型族
+- [LRD NPC Bundle](https://lost-rabbit-digital.itch.io/lrd-npc-bundle) GodotPlugin (paid): NPC traversal and action AI, 50+ actions
 #### LLM-GAME-AI
 - https://github.com/KsanaDock/Microverse
 - [agentcore-ai-game-command-framework](https://assetstore.unity.com/packages/tools/generative-ai/agentcore-ai-game-command-framework-343114)
@@ -5834,6 +5837,7 @@ Showing off the power of shader properties in Unity
 - https://github.com/survivorr9049/LineRenderer3D
 - https://github.com/Yword/Unity-SmoothLineTrail
 - [verlet](https://assetstore.unity.com/packages/tools/physics/toolkit-for-verlet-motion-2026-337828) unity-plugin
+- [PixelRope](https://github.com/Lost-Rabbit-Digital/lrd_pixel_rope_physics) Godot 4 pixel-perfect 2D Verlet rope physics, godot-plugin (MPL-2.0)
 #### Unity-Update
 - https://github.com/sotanmochi/PlayerLooper
 - https://github.com/Refsa/PlayerLoopInjector
