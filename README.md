@@ -1058,6 +1058,7 @@ Table of Contents
 - [flux-dynamic-hair](https://assetstore.unity.com/packages/tools/animation/flux-dynamic-hair-skirt-tail-bone-control-tool-164940?)
 - [fluffy-grooming](https://assetstore.unity.com/packages/tools/modeling/fluffy-grooming-tool-193828)
 - [Unity-HairFX-Tutorial](https://learn.u3d.cn/tutorial/Unity-HairFX-Tutorial?
+- [vibegameengine/mesh-2-hair](https://github.com/vibegameengine/mesh-2-hair)：mesh-2-hair：在浏览器中用 WebGPU 把单个网格的 .GLB 角色半身像（Tripo、Meshy、Rodin、ZBrush 等雕刻或 AI 生成、皮肤以绿幕色标记）转换为可用于生产的 3D 头发与面部毛发 groom：按绿幕皮肤遮罩分离头发区域并去除绿溢色，重建封闭的头皮与被胡须遮住的上唇、下颌轮廓；生成头皮头发、胡子、络腮胡、胡茬和眉毛五个区域的发丝曲线；提供 7 种 Blender 风格的实时发丝曲线雕刻笔刷和 60 Hz 的 Chaos/Niagara FTL-XPBD 发丝物理；导出符合 UE5 Groom 导入规范与 MetaHuman 的二进制 Ogawa Alembic (.abc)，以及 OBJ 折线、JSON 曲线和 GLB；另有无界面 SDK；MIT 许可
 ##### Human/Stage
 - [poser](https://www.posersoftware.com/) 
 - [daz3d](https://www.daz3d.com/home)
@@ -1102,6 +1103,7 @@ Table of Contents
 - [nuke](https://www.foundry.com/products/nuke)
 - [emberGen](https://jangafx.com/software/embergen/)
 - [vfx.lab](https://github.com/spellbound-labs/vfx.lab)：浏览器里的风格化 3D 特效绘制工具，面向游戏和动漫：沿路径绘制粒子、飘带和着色网格，用时间轴叠层，可一键套风格并导出视频、精灵图或效果文件
+- [achrefelouafi/VFXPlayground2Gen2ThreeJS](https://github.com/achrefelouafi/VFXPlayground2Gen2ThreeJS)：浏览器里的 Three.js 法术特效秀（VFX Shots 2）：十个实时电影级法术，可暂停、逐帧回放并在编辑器里调大小、光晕和颜色；在线演示 https://vfxplayground2.chirostudio.xyz/
 ##### Course
 - https://study.163.com/course/introduction.htm?courseId=1002818014#/courseDetail?tab=1
 #### Material
@@ -1489,6 +1491,7 @@ Table of Contents
 - https://github.com/linfuqing/ZGUPEntitiesAnimations supported
 - [AnimationRiggingExtensions](https://github.com/madc0der/AnimationRiggingExtensions) Repository with patched or new constraints for Unity AnimationRigging package
 - [unity-animation-system](https://github.com/amirhoseinjfri/unity-animation-system) A robust Unity animation manager that enables smooth crossfade transitions, queuing, looping, and layer locking with callback support
+- [GameFXAI/reverse-animate-anything](https://github.com/GameFXAI/reverse-animate-anything)：把任意已绑定骨骼的 3D 角色或生物的动画重定向到 AI 生成的 3D 模型的引擎与命令行工具：自动检测 Unity Humanoid、UE5、VRM、Mixamo、ActorCore 等目标骨骼预设，标定 T 姿势，带脚部接触检测、双骨腿部 IK 与地面钳制；可为未绑定的 AI 生物网格重建 123 骨骨架并转移蒙皮权重，提供量化基准和单片段校验，无损导出带动画的 GLB；另有实验性的视频动作匹配流程（供编程 Agent 对照参考视频修正动作）和只读 MCP 服务器
 #### Character-Controller
 - [Project_TCC](https://github.com/unity3d-jp/Project_TCC)
 - [Unity-3d-Movements](https://github.com/Egecekic/Unity-3d-Movements)
@@ -1779,6 +1782,8 @@ Table of Contents
 * https://github.com/Remyuu/Unity-Interactive-Grass
 * https://github.com/AkilarLiao/UnityURP-Procedural-DrawMeshInstancedIndirect
 * https://github.com/Mithzzx/Project-GrassFlow
+- [maxliebscher/weedsjs](https://github.com/maxliebscher/weedsjs)：面向 Three.js（WebGPU 与 WebGL 2）的程序化植被库：根据种子和描述地形的函数，用 JavaScript 生成草地、作物、藤蔓、花园与林地的植物几何和材质贴图；几何 API 可在浏览器、worker 或 Node.js 中运行，光照、阴影、雾和风由场景提供；近处植物显示单颗谷粒、花瓣和浆果，远处田野改用更简单的形状并在移动时复用实例缓冲；植物库含 82 个条目、20 个生物群系和 17 个可交互栖息地；MIT 许可
+- [SamG-Coder/ProcThreeTree](https://github.com/SamG-Coder/ProcThreeTree)：TreeGen Studio：为 Unity、Unreal Engine、Godot、Blender 和 Three.js 生成树木网格、LOD 和风力数据的工具；在支持 WebGL2 的浏览器中本地生成几何与贴图，也可离线打开；提供 1,362 个植物预设、54 个场景资产和 25 种岩石，可手绘树枝、用着色器图调整树叶与树皮风格，或用英文描述生成树木；MIT 许可
 #### Road 
 - [Easyroads3d](https://assetstore.unity.com/packages/tools/terrain/easyroads3d-pro-v3-469) UnityPlugin
 - [Path-painter](https://assetstore.unity.com/packages/tools/terrain/path-painter-163352) UnityPlugin
@@ -1824,6 +1829,7 @@ Table of Contents
 * [DracoUnity](https://github.com/atteneder/DracoUnity) Unity package that integrates the Draco 3D data compression library within Unity.
 ## Data
 #### Metadata/Excel/Schema/Proto
+- https://github.com/kcl-lang/kcl
 - https://github.com/Nimblesite/typeDiagram
 - https://gravitino.apache.org/
 - https://github.com/yuyixiaoxiang/electron_excel_merge
@@ -2103,6 +2109,7 @@ UnityEngineIL2CPPUtilityClass only for 2022.2~2022.3
 * [unity-git-locks](https://github.com/TomDuchene/unity-git-locks) Provides an extensive Unity integration for Git LFS locks, which are are essentials when working in teams to prevent conflicts, especially on binary files.
 * [Gitostory](https://github.com/emirkivrak/Gitostory)
 * [UnityEditorGitTool](https://github.com/kamgam/UnityEditorGitTool) A tool which automatically saves the git hash into a text asset
+- [cmzy/geetree](https://github.com/cmzy/geetree)：纯 GPU 渲染的专业 Git 客户端，用 Rust 和 GPUI（Zed 的 UI 框架）编写，支持 macOS、Windows 和 Linux；面向超大仓库，150 万个提交可在半秒内打开，并可按提交信息、作者、路径和 diff 毫秒级搜索；提供并排 diff、按块暂存、三方合并、blame 和任意版本对比
 
 #### article
 - [Git分支管理实践](https://zhuanlan.zhihu.com/p/72946397)
@@ -3096,6 +3103,7 @@ A simple to use TCP and UDP networking library for .NET. Compatible with Unity
 - https://ciphrd.com/
 - https://github.com/IxxyXR/polyhydra-upm
 - https://github.com/keenanwoodall/Sketch
+- [antfu/img-auto-parallax](https://github.com/antfu/img-auto-parallax)：可直接替换 <img> 的 Web Component：在设备本地为照片估计深度并做视差动画，基于 Vercel vgpu；无 WebGPU 时可提供预计算深度图并用 WebGL 回退
 
 ## 并发执行和多线程
 ### CPP
@@ -5157,6 +5165,7 @@ Showing off the power of shader properties in Unity
 - [PureJSB](https://github.com/linkabox/PureJSB)
 - [gravity](https://github.com/marcobambini/gravity)
 - [quickjs](https://github.com/horhof/quickjs)
+- [rowanellis-113/quickjs-turbo](https://github.com/rowanellis-113/quickjs-turbo)：在 QuickJS 体量下接近 V8 --jitless 的嵌入式 JS 引擎：基于 QuickJS-NG 0.17.0，用原生汇编加速、零 JIT、0 RWX，并保持 quickjs.h 可替换接口
 - [wren](https://github.com/wren-lang/wren)
 - [skip](https://github.com/skiplang/skip) Skip is a general-purpose programming language that tracks side effects to provide caching with reactive invalidation, ergonomic and safe parallelism, and efficient garbage collection. Skip is statically typed and ahead-of-time compiled using LLVM to produce highly optimized executables.
 - [miniJVM](https://github.com/digitalgust/miniJVM) Develop iOS Android app in java, Cross platform java virtual machine， embeded jvm , the minimal jvm . 
@@ -6455,6 +6464,7 @@ This tool not only lists ShaderCompiles, but also automatically creates ShaderVa
 - http://www.gfxcamp.com/houdini-185462/
 - https://www.iiicg.com/
 - https://www.cger.com/
+- [LewisOrton/tailremote · README.zh-CN.md](https://github.com/LewisOrton/tailremote/blob/main/docs/i18n/README.zh-CN.md)：TailRemote：0.5 MB 的原生远程桌面宿主端，支持 macOS、Windows 与 Omarchy（Arch Linux · Hyprland），基于 Tailscale；通过 P2P WebRTC 向任意电脑、iPad 或手机浏览器串流最高 120fps 的硬件 HEVC 画面，观看端无需安装客户端，也可切换为局域网 / VPN 模式（兼容 Headscale、NetBird、ZeroTier 或自建 WireGuard）
  
  ## Package
  - https://github.com/AIDotNet/NuGet.Next
@@ -6499,6 +6509,7 @@ This tool not only lists ShaderCompiles, but also automatically creates ShaderVa
 - https://github.com/NvChad/NvChad
 - https://github.com/athasdev/athas
 - https://github.com/Infatoshi/OpenSquirrel
+- [rokartur/vsrustium](https://github.com/rokartur/vsrustium)：用 Rust（GPUI）重写的 Visual Studio Code 原生应用：工作台、编辑器与服务为 Rust，扩展仍跑在上游扩展宿主上，外观、快捷键与扩展 API 对齐 VS Code
 
 ## 游戏策划
 - https://zhuanlan.zhihu.com/p/67963068
@@ -6519,6 +6530,7 @@ This tool not only lists ShaderCompiles, but also automatically creates ShaderVa
 - https://github.com/Raphire/Win11Debloat
 - https://github.com/memstechtips/Winhance
 - https://github.com/pranshuparmar/witr
+- [Ray-lea/Argus](https://github.com/Ray-lea/Argus)：用 Rust 与 GPUI Kit 做的现代 Windows 任务管理器：进程监控与系统信息，官网可在浏览器里预览完整界面
 ## Interest is the best teacher 
 - https://github.com/eternity4719/HowToLiveBetter
 - https://github.com/alaskasquirrel/Chinese-Podcasts

@@ -173,6 +173,7 @@
   - [Drawio](#drawio)
 - [应用场景 Applications](#应用场景-applications)
   - [Office](#office)
+- [Agent-Office](#agent-office)
   - [Writing](#writing)
   - [Writing \&\& Novel](#writing--novel)
   - [unslop](#unslop)
@@ -285,6 +286,10 @@
 - [ZHO-ZHO-ZHO/ZHO-nano-banana-Creation](https://github.com/ZHO-ZHO-ZHO/ZHO-nano-banana-Creation)：我的 nano-banana 创意玩法大合集！ 持续更新中！.
 - [gemini-cli-extensions/nanobanana](https://github.com/gemini-cli-extensions/nanobanana)：Gemini CLI 扩展：用 Nano Banana 模型生成和编辑图像
 - [Voyager](https://voyager.nagi.fun/)：直观的导航。强大的组织。简洁优雅。
+- [@xiaoerzhan 的帖子](https://x.com/xiaoerzhan/status/2130545891790688767)：X 文章《Nano Banana 3 终极提示词指南（Google 官方 · 中文全译）》：Google Cloud 博客《The ultimate Nano Banana 3 prompting guide》（2026-12-09）的全文中文翻译，介绍 NB3 的精准编辑、透明抠图、图层分解、带可编辑文字的分层 SVG、颜色与字体控制、最高 8K 等新能力，给出新手五条基本功、写稳定提示词的四个习惯，以及各项新能力的分步提示词框架与常见问题修法；示例提示词附中文译文与英文原文
+- [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library)：Nano Banana 3 提示词与案例库：收录 205 个 Nano Banana 3 实际工作流案例（其中 37 个附原始提示词），按 Live2D/可交互 2D、网站滚动与交互、游戏与透明素材、全景图、拆层与可编辑输出等分类，另附 Nano Banana 2 提示词画廊，多语言 README
+- [@vastxie 的帖子](https://x.com/vastxie/status/2130543214084215041)：零 3D 建模，用 Nano Banana 3 做三个 8K 360° 交互世界（按真实方位对齐的深圳湾、珠峰峰顶、3D 魔法树屋）：先出 11520×5760 的 8K 等距柱状全景底图，再把底图反喂 NB3 生成像素对齐的法线图、深度图与语义分割图，代码磨平拼缝后把四张图包回球面，实现实时打光与动效，可输出离线单文件 WebGL 或卡点视频；附可交给 Agent 的四步流程
+- [@GeekCatX 的帖子](https://x.com/GeekCatX/status/2130703561499841012)：X 文章《Antigravity + Nano Banana 3：6 个真能出活的硬核玩法与 5 条搞钱路线》：6 个玩法包括静态立绘拆件做零 SDK 本地 Live2D 皮套、原生透明 3 层景深做 4K 视差滚动官网（Google 官方 demolab Skill）、游戏精灵图与整套 2D 素材、深度图+法线图做浏览器实时重打光、HEX 色值与分层 SVG 做品牌物料、Google Flow 抽主体做 2.5D 动效，另附 5 条变现路线、避坑点和提示词
 
 ### Canvas
 - [Justin-sky/ai-art-engine](https://github.com/Justin-sky/ai-art-engine)：AI 艺术创作引擎，专业的短视频，游戏3D资产，2D资产，广告创作工具.
@@ -337,6 +342,7 @@
 - [@RainbowYuhui 的帖子](https://x.com/RainbowYuhui/status/2059586371959001436)：MRT（CVPR 2026）：让图像生成输出分层结果，支持文本/图像/图层到图层
 - [关于一个 AI 拼 UI 的方案](https://zhuanlan.zhihu.com/p/2063263905963579316)：知乎专栏文章
 - [assistant-ui/tool-ui](https://github.com/assistant-ui/tool-ui)：用于 AI 界面的 UI 组件：把工具调用从原始 JSON 变成可交互的审批、表单、表格、图表和媒体卡片，采用 shadcn/ui 的复制粘贴模式
+- [Nirikshak01/openui-go](https://github.com/Nirikshak01/openui-go)：OpenUI Lang 1.0 的原生单文件 Go 终端 UI 渲染器（基于 Bubble Tea 与 Lip Gloss）：通过 SSE 从 OpenUI Gateway 流式接收 OpenUI Lang，或从 stdin 读入 git log、git diff 等，增量解析并在终端中渲染交互界面，支持 Kitty 高清图片、TrueColor、盲文图表、详情弹窗与鼠标点击，内置 18 个免 API Key 的开放 API 与网页抓取来实时补充提示词
 
 ### UI2Code
 - [@WebPAI（GitHub 主页）](https://github.com/WebPAI)：AI 驱动的 Web 开发组织（WebPAI）
@@ -404,6 +410,9 @@
 - [kgoedecke/doop](https://github.com/kgoedecke/doop)：开源的 Paper.design 替代：人与 AI Agent 实时共同设计的多人画布，内置 MCP
 - [Awwwards Sites of the Month](https://www.awwwards.com/websites/sites_of_the_month/)：Awwwards 每月站点奖（Site of the Month）精选，汇集全球网页设计与开发的获奖作品，供设计灵感参考
 - [@aigclink 的帖子](https://x.com/aigclink/status/2125591094201295232)：介绍英伟达智能体视觉创作框架 Nemotron-Labs-VisualCreation，核心理念「像素即代码」：把图像生成与 SVG/HTML 等结构化生成结合，再用 Agent Harness 做检查和局部返工
+- [@JaceSpidoodle 的帖子](https://x.com/JaceSpidoodle/status/2129396769113112592)：整理可放进提示词的 UI/UX 专业词汇：操作手感、动效、状态连续性、信息架构、视觉感知与 AI 交互设计等
+- [@VaneAILab 的帖子](https://x.com/VaneAILab/status/2130259942645100819)：整理 130 个决定产品高级感的 UI/UX 专业术语（13 类：操作手感与交互精度、响应速度与动效、状态管理、软件架构、人机交互与认知、信息架构与导航、视觉感知、人体工学、视觉工艺与字体排版、无障碍、AI 交互设计、容错与反馈、设计系统与行为伦理），每个术语配一句释义，方便写进提示词、说清想要的交互效果
+- [DouyinFE/semi-design · README-zh_CN.md](https://github.com/DouyinFE/semi-design/blob/main/README-zh_CN.md)：Semi Design（Semi UI）：现代、全面、灵活的设计系统和 React UI 库，致力打通 DesignOps 与 DevOps，快速搭建美观的 React 应用；提供 Figma 设计稿转代码插件、设计系统管理工具 Semi DSM 与大量 Design Token，支持 50 多种语言、SSR 与 TypeScript，并易于兼容 Web Components
 
 ### Logo
 - [Nutlope/logocreator](https://github.com/Nutlope/logocreator)：基于 Flux（Together AI）的免费开源 Logo 生成器
@@ -429,12 +438,15 @@
 - [liyue-aigc/female-outfit-director](https://github.com/liyue-aigc/female-outfit-director)：女性多套穿搭拼贴首帧与卡点换装视频导演 Skill.
 - [threerocks/sweety-handdraw-video](https://github.com/threerocks/sweety-handdraw-video)：从主题或文章制作完整手绘讲解视频：按部位描线、逐字书写、VoiceStudio 配音
 - [nexu-io/openmotion](https://github.com/nexu-io/openmotion)：开源的 Claude Motion 与剪映（CapCut）替代：把参考视频变成可编辑、套用品牌素材的动态图形，导出适配 YouTube、Shorts、Reels、TikTok 的 MP4
+- [maobao-ai/banana3-25d-parallax](https://github.com/maobao-ai/banana3-25d-parallax)：Antigravity Agent Skill：把一张平面图做成 60fps 2.5D 视差短视频；用 Nano Banana 3 并行拆出 3~6 层原生透明 RGBA 图层并自动补全被遮挡的背景，再用 OpenCV + FFmpeg 做 3D 摄像机透视投影渲染，像素锁定原画
+- [google-gemini/demolab · nano-banana-parallax](https://github.com/google-gemini/demolab/tree/main/skills/nano-banana-parallax)：Google Gemini 团队的 Agent Skill：用 Nano Banana 3 的原生透明能力，配合 Node.js + sharp 的 RGBA 图层流程和 Playwright 像素对比度 QA，搭建滚动驱动的 4K 多层 2.5D 视差叙事网站（默认规划 5~6 个场景，每场景约 3 个景深平面）
 
 ### Code2Video
 - [showlab/Code2Video](https://github.com/showlab/Code2Video)：通过代码生成视频（ICML 2026）
 - [HarleyCoops/Math-To-Manim](https://github.com/HarleyCoops/Math-To-Manim)：从文本和图片生成数学与物理动画及学习笔记（Manim）
 - [academa-labs/manimgx](https://github.com/academa-labs/manimgx)：面向 Agent 的动画引擎：沿用 Manim Python API、Rust GPU 内核，极速生成数学与 3D 视频
 - [ChetasLua/crimson-loong](https://github.com/ChetasLua/crimson-loong)：赤龍：用单个 HTML 文件实现的 90 秒巨龙短片，基于 Three.js，以代码生成网格、纹理和音乐，无外部素材
+- [@0xMovez 的帖子](https://x.com/0xMovez/status/2131492985753960513/photo/1)：称 OpenAI 设计负责人分享了用 GPT-6.3 Astra 制作超写实动态视频的提示词，建议把它贴进 GPT-6.3 Astra，让它据此搭建一间高级动态影像工作室；配图是署名为 OpenAI 设计负责人 Ian Silber 的研究笔记「GPT-6.3 ASTRA MOTION STUDIO PROMPT」（面向 Codex harness）：让 Codex 中的 GPT-6.3 Astra 担任工作室，按项目规划分镜、渲染视频并审查，附输入、设置、流程、合成规范、验证与交付等约定
 
 ### Media Engine
 - [pixelxzen/phantom-motion](https://github.com/pixelxzen/phantom-motion)：Phantom Motion 是一个极其硬核的交互式动态视觉叙事生成器。
@@ -476,6 +488,7 @@ The full voice I/O stack, running locally on your machine.
 - [patch-gg/anymove](https://github.com/patch-gg/anymove)：从一段 AI 视频为任意生物做动作捕捉：单帧双相机、DINOv2 关节点，拟合绑定并输出 GLB
 - [blendi-remade/prompt2rig](https://github.com/blendi-remade/prompt2rig)：输入动作描述即可让绑定角色表演：快速视频模型 + GVHMR + 实时 Mixamo 重定向
 - [toyxyz/toyxyz-motion-ai-tool](https://github.com/toyxyz/toyxyz-motion-ai-tool)：在 Blender 中使用 Kimodo、ARDY 和 MotionBricks 生成、编辑并导出 SOMA 动作
+- [toyxyz/toyxyz_RGBMocap](https://github.com/toyxyz/toyxyz_RGBMocap)：原生 Windows 视频动作捕捉应用：本地 AI 从视频估计人体动作，支持接触修正、人形重定向，以及 FBX/VMD 导出；可多机位、实时推流到 Blender 与 Unreal MetaHuman，可选 MAMMA、PromptHMR、GEM-X 等模型运行时
 - [NVlabs/GEM-X](https://github.com/NVlabs/GEM-X)：NVIDIA 开源的单目全身 3D 人体姿态估计：基于 SOMA 体模，从图像或视频估计身体姿态、手部姿态和时序身体运动，并可重定向到 Unitree G1
 
 ### Spine-Animation
@@ -483,7 +496,28 @@ The full voice I/O stack, running locally on your machine.
 - [CognotEngine/amberpipeline](https://github.com/CognotEngine/amberpipeline)：AmberPipeline：面向游戏开发者的提示词到二进制资源中间件，连接 AI 创作与引擎运行时
 - [@CognotEngine（X 主页）](https://x.com/CognotEngine)：端到端 AI 视频制作
 - [tsunehimatoi/psd2live](https://github.com/tsunehimatoi/psd2live)：把分层 PSD 转成可编辑 Live2D 模型：自动绑定、网格、物理、动画并导出 cmo3/moc3
+- [sayaka-aiart/Live2D-Parts-Splitter](https://github.com/sayaka-aiart/Live2D-Parts-Splitter)：本地 GUI 工具与提示词集：借助 Gemini API（gemini-4-neon、gemini-nano-banana-3 等）把立绘拆成适合高可动 Live2D 的部件，AI 自动设计分层（含通用 58 层预设）、可转成 A 姿势，并导出带日文图层名和混合模式（通常/乗算/加算/スクリーン）的 Photoshop / Live2D Cubism 兼容 PSD
+- [haskaomni/koma-rig](https://github.com/haskaomni/koma-rig)：KomaRig：AI 2D 插画自动拆件与实时绑骨工作台；上传一张静态 2D 角色插画或用提示词生成透明底立绘，调用 Gemini Nano Banana 3 自动拆出像素对齐的 RGBA 图层（头发、脸、眼白/瞳孔、闭眼与口型差分等），在浏览器内用实时网格变形与弹簧物理驱动，可校准锚点并一键导出绑骨资产包（.zip）
+- [kumi0708/Live2D-like](https://github.com/kumi0708/Live2D-like)：Live2D 风角色查看器：把一张插画用 Nano Banana 3 拆成的部件图，在浏览器中用 WebGL 网格变形做出 Live2D 式动作（视线与脸跟随鼠标、眨眼、呼吸、头发与翅膀摆动、点击跳跃、拖拽回弹），支持参数滑块和部件放置编辑；不使用 Live2D Cubism SDK，纯 HTML/CSS/JavaScript
+- [Misakago/langcore-live2d-studio](https://github.com/Misakago/langcore-live2d-studio)：LangCore Live2D Studio：零 SDK 的浏览器 WebGL2 Live2D 工作室；用 Nano Banana 3 把一张角色设定图拆成 47 个像素对齐的 RGBA 图层并绑骨，自研 4×4 三次贝塞尔 FFD 变形、Physics3 耦合摆锤物理，本地 MediaPipe ARKit 52 面捕（隐私模式）与麦克风口型同步，桌面/手机自适应、5 种语言，附可复用 Agent Skill nb3-live2d-studio
+- [VITASID57/nanobanana3-live2d-playground](https://github.com/VITASID57/nanobanana3-live2d-playground)：DUDU · Live2D：用 Nano Banana 3 原生 RGBA 透明拆层与零依赖纯原生 WebGL 做的双幕交互网页；第一幕半身 Live2D 互动（视线跟随、柔美闭眼过渡、猫爪果冻物理、麦克风口型、音浪星环），第二幕 9 层琉璃解剖 3D（X 光透视、激光扫描、3D 切片展开），附 Nano Banana 3 拆层避坑经验
+- [@memuringo7544 的帖子](https://x.com/memuringo7544/status/2130646166211822037)：X 文章《Museにイラスト1枚から「動くLive2D風アバター」をつくってもらう記事（丸投げ用）》：可直接交给 Muse 执行的制作规格书，从本地一张插画出发，用 Nano Banana 3 拆分部件、用开源引擎 Iki（zeikar/iki）自动绑骨，做出会动、会说话、会换表情的 Live2D 风桌面虚拟形象（28 个参数、表情、动作、物理、语音反应）
+- [@MarkBaii 的帖子](https://x.com/MarkBaii/status/2130851869841113416)：整理目前开源、能直接在线试玩的 Nano Banana 3 Live2D 皮套仓库和体验入口：LangCore Live2D Studio、KomaRig、Nano Banana 3 × WebGL2 Rig Viewer、Live2D Forge、Live2D-like、LivLiv-R3-NB，以及 OBS 口播教程和 NanoLive2D 换装参考
+- [fanhhh1103/nano-banana-3-live2d-rig](https://github.com/fanhhh1103/nano-banana-3-live2d-rig)：Nano Banana 3 × WebGL2 Live2D Rig Viewer：零依赖的 WebGL2 实时 Live2D 骨骼查看器，用 Nano Banana 3 与 Antigravity 拆出 25 个像素对齐的透明 RGBA 部件，带弹簧物理和 2.5D 转头，MIT 开源
+- [pengx17/live2d-forge](https://github.com/pengx17/live2d-forge)：Live2D Forge：单图到 Live2D 的编译命令行与纯 WebGPU 浏览器播放器，把静态立绘做成 2K 分层 PSD、单文件 .k2d 角色包和 60fps 实时网页形象，可用 Nano Banana 3 拆层，并带自动质检
+- [GBSOSS/nano-live2d](https://github.com/GBSOSS/nano-live2d)：Open Avatar：基于 Live2D 和 Gemini 的 2D 数字人，可用文字描述或服装参考图给已有 Live2D 模型换装并更新贴图
 - [shinshin86/mesh-avatar-studio](https://github.com/shinshin86/mesh-avatar-studio)：借助编程 Agent 和本地编辑器，把一张插画变成可动的 2D 网格头像
+- [lobehub/lobehub-live2d-studio](https://github.com/lobehub/lobehub-live2d-studio)：LobeHub Live2D Studio：上传一张角色立绘，在浏览器里自动拆件、为每个部件生成网格并绑定，变成会呼吸、眨眼、转头、摆动头发的 Live2D 风格角色；只用 WebGL2，不依赖 Cubism SDK、后端或密钥，处理都在浏览器内完成；面部绑定含分层眼睛、闭眼/笑眼/星星眼、五种口型和八种表情，发束用弹簧链，裙摆、飘带等各有物理；可导入 PNG 图层或 ZIP，导出绑定 JSON 和部件 PNG 包；可选附带用 Nano Banana 3 拆图层的工作流和 Skill
+- [sa2kiryo/Keshin2D-Unlimited](https://github.com/sa2kiryo/Keshin2D-Unlimited)：Keshin2D Unlimited：在浏览器中运行的 2D 全身虚拟形象，基于 rotejin/Keshin2D，把全身模型和轻柔的动作作为标准；用 WebGL2 对分好部件的图做网格变形，逐帧绘制脸的朝向、视线、眨眼、表情、口型和头发饰品的摆动，可用鼠标、Web 摄像头或自动表演驱动，支持麦克风口型（按元音变换口形）并以透明背景输出到 OBS 浏览器源；可用一张角色图配合图像生成（Codex CLI 等）和附带工具制作自己的模型；只需 Python 与浏览器，程序为 MIT 许可
+- [KAL0st/vts-texture-gradient-studio](https://github.com/KAL0st/vts-texture-gradient-studio)：VTS Texture Gradient Studio：VTube Studio 独立的 Live2D 模型纹理集渐变映射插件（Windows x64，C++20，也兼容 PiyLive 插件系统），为指定 ArtMesh 添加 Photoshop / CSP 风格的渐变映射图层，覆盖保存全分辨率纹理集 PNG 并自动触发 VTube Studio 热读取新纹理；支持多图层叠加、2–8 色标渐变、7 种混合模式、自定义颜色预设和多套纹理集预设，可用全局快捷键或 VTS 内部热键切换纹理集，内置备份与一键还原；MIT 许可
+- [getzipzi/zipzi-2d](https://github.com/getzipzi/zipzi-2d/tree/main)：Zipzi 2D：与 AI 一起创作的开源 2D 建模与动画工具，支持 Live2D Cubism 的参数建模和 Spine 的骨骼动画工作流，并提供各自的工作区布局；可视化桌面编辑器与 Python API 相连，用户和 AI 编程 Agent 查看、编辑同一个模型并共享撤销历史；基于 Rust 和 GPUI，支持 macOS 和 Windows，处于早期开发阶段；SDK 为 MIT 许可，编辑器为 GPL-3.0-only
+- [jeffstudio-dev/Jeff-live2d](https://github.com/jeffstudio-dev/Jeff-live2d)：Jeff Live 2d：纯 TypeScript 手写的零 SDK WebGL2 二游动态立绘引擎；无需 PSD、Live2D Cubism 或闭源运行时，在浏览器中以 60 FPS 实时驱动 20–25 层的多层立绘，带平滑的丝带流场变形、隔离眨眼、隔离的胸部呼吸和程序化 GPU 光效，可 60 帧所见即所得导出无缝循环视频；附带可复用的跨平台 Agent Skill，用 Nano Banana 3 直出透明图层，并做 3 轮自动质检；MIT 许可
+- [mixel-games/mixel-toolbox](https://github.com/mixel-games/mixel-toolbox)：Mixel Toolbox：开源、免 SDK 的 WebGL2 Live2D 角色工坊，在浏览器中把单张二次元立绘做成 60 FPS 的多层 2.5D 虚拟主播；含 6 套 3D 虚拟直播间与 2D×3D 轮廓逆光融合、4 轨 BGM/环境音/TTS 混音台、离线 6DoF ARKit 52 面捕与 FFT 五元音口型、分层 .psd 导出、独立播放器 SDK @mixel/live2d-player 和 AI Agent MCP 自动质检修复；另有 Windows 桌宠 Lite 预览版；MIT 许可
+- [flowith-ai/vibe-puppet](https://github.com/flowith-ai/vibe-puppet)：vibe-puppet：一张角色图进去，产出同一个角色的多种形态；用 Nano Banana 3 绘制角色并拆成零件，再由代码驱动，可做成口型跟随声音的虚拟主播、随倾斜闪光的收藏卡、360° 角色世界、带 AI 视频特效的动态漫画、角色当主角的小游戏、2.5D 视差角色官网、动态表情包和由代码渲染的预告片；v4 把绑骨锁定到原图（像素锁定），使静止时绑好的角色就是那张图，并支持角色的第二形态与变身
+- [funsanity/Spine-AI-Generator](https://github.com/funsanity/Spine-AI-Generator)：Spine AI Generator：把一张 2D 立绘自动拆成部件、生成骨架并导出成 Spine 工程的本地工具；由视觉模型判断部件与遮挡关系，用 SAM 等做像素级切图，按遮挡关系推断层级，生成骨骼、网格和权重，可用图像生成模型补全被遮挡部分；一键导出 Cocos、Unity、LayaAir、Phaser、PixiJS 与 Spine 编辑器各版本的资源，以及可在 Spine 编辑器中继续编辑的 .spine 工程；Apache-2.0 许可
+- [atemoyacode-sudo/i-See-through](https://github.com/atemoyacode-sudo/i-See-through)：把单张角色立绘拆分成可编辑图层和相对深度图的工具：受 See-through 启发的独立 CPU 实现，用共 191.7 MB 的四个 ONNX 模型预测身体与面部图层、修补被遮挡区域的颜色并估计各部件的相对深度，通过 ONNX Runtime 在本地推理；输出分层 PSD（layers.psd）、RGBA 图层与深度图的 ZIP、JSON 清单等；示例中拆出 19 个可见图层和 19 张深度图；效果最好的是透明背景上的单张正面角色插画；CLI 代码采用 Apache-2.0 许可，模型权重另受上游 Open RAIL++-M 与 Open RAIL-M 使用限制
+- [vonzoxo/pandeer-chan-live2d-studio](https://github.com/vonzoxo/pandeer-chan-live2d-studio)：Pandeer-chan Live2D Studio：基于 React 19 + TypeScript + 原生 WebGL2 网格变形 + MediaPipe 纯本地摄像头面捕打造的轻量级 Live2D 虚拟形象交互工作台与 OBS 无背景透明直播源，内置单目录即插即用角色包架构与跨平台 Nano Banana 3 AI 自动拆图 Agent Skill；不依赖 Live2D Cubism SDK 或 Three.js，支持 2.5D 球面透视扭头与发丝物理、12 种动态表情与部位点击、摸头等互动；角色包放入 public/characters/<ID>/ 即可加载，无需修改代码或重新编译，兼容 4 层到 25 张 PNG 的角色；代码采用 AGPL-3.0 许可，原创形象 Pandeer-chan-Q 的美术与图层资产版权归作者所有
+- [rotejin/Keshin2D](https://github.com/rotejin/Keshin2D)：Keshin2D（化身 2D）：让角色立绘在浏览器里动起来的 2D 虚拟形象，只用一张立绘也能做出自己角色的模型；把拆成部件的角色图用 WebGL2 做网格变形，逐帧绘制头部朝向、视线、眨眼、表情、嘴形，以及头发和饰品的摆动；可用鼠标、摄像头或自动方式操控，有 26 种表情、麦克风口型同步、6 种演出、13 种手势和变身 Q 版，可透明输出到 OBS 浏览器来源，也能用指令让直播画面做动作；从一张立绘出发，可用图像生成（Codex CLI）和附带工具制作新角色；不需要专门的建模软件，运行只需 Python 和浏览器；不是 Live2D 公司的产品，也不能读取 Live2D 模型；MIT 许可
 
 ### Digital-Human & Live2D
 - [duixcom/Duix-Avatar](https://github.com/duixcom/Duix-Avatar)：Truly open-source AI avatar(digital human) toolkit for offline video generation and digital human cloning.
@@ -513,16 +547,19 @@ The full voice I/O stack, running locally on your machine.
 - [chyinan/Kokoro-Engine](https://github.com/chyinan/Kokoro-Engine)：跨平台虚拟角色沉浸式交互引擎：将 Live2D、LLM、TTS、STT 集成在同一运行时，支持角色卡、本地优先记忆，以及 MOD 与 MCP 扩展
 - [hsuehly/xiaoyu](https://github.com/hsuehly/xiaoyu)：基于 Flutter 的开源数字人陪伴 App，支持 iOS 与 Android，接入 Vidu，实现实时语音、视频互动与快捷动作
 - [cyber-xiaoya/cyber-xiaoya-live](https://github.com/cyber-xiaoya/cyber-xiaoya-live)：赛博小雅直播版：基于 Vidu S2 的组件版数字人，开源 AGPL-3.0，覆盖舞台页、本地桥和弹幕/歌单/录播全链路
+- [shengshu-ai/Vidu-S3](https://github.com/shengshu-ai/Vidu-S3)：Vidu S3 开源仓库：实时互动数字人与实时视频编辑；Avatar 以口型和肢体动作驱动肖像，Editing 用文本或参考图改直播画面或录像，官方描述还提到代码驱动游戏
 - [hyperlogue/catchlight](https://github.com/hyperlogue/catchlight)：实时 2.5D 角色动画工具栈：通过变形 2D 部件模拟 3D 运动，提供浏览器演示、本地编辑器，以及可供 Agent 共同编辑的会话
 - [Ikaros-521/AI-Vtuber](https://github.com/Ikaros-521/AI-Vtuber)：Luna AI 虚拟主播：可用 Live2D、VTube Studio、UE5 等形象，直连 B 站、抖音、快手、视频号、YouTube、Twitch、TikTok 弹幕，支持 TTS、变声和循环播文案
 - [HumanAIGC-Engineering/OpenAvatarChat](https://github.com/HumanAIGC-Engineering/OpenAvatarChat)：阿里通义团队开源的实时数字人对话框架：模块化接入 ASR、LLM、TTS 和多种形象（LiteAvatar、LAM、MuseTalk、FlashHead），适合客服、展厅讲解和陪聊
 - [@xiangxiang103 的帖子](https://x.com/xiangxiang103/status/2125427384254120269)：整理了 6 个可自建 AI 主播的开源项目（赛博小雅、LiveTalking、Open-LLM-VTuber、AI-Vtuber、OpenAvatarChat、Gary AI 直播间），覆盖弹幕、换装、点歌、卖货和陪聊
 - [nanlingyin/soullink-emotion-sdk](https://github.com/nanlingyin/soullink-emotion-sdk)：与框架无关的实时 Live2D 表情与动作 SDK：用连续 VAD 情绪、FACS/AU 合成和分层动画驱动桌宠与 AI 角色，可自动适配不同模型
 - [towardsyoung/LiveStudio-Live](https://github.com/towardsyoung/LiveStudio-Live)：本机 Chrome 里的直播互动工作台：按进场、关注和关键词弹幕插播素材，输出干净的 9:16 竖屏窗口给抖音直播伴侣或 OBS 采集；可离线模拟互动，本身不负责推流
+- [locraftapp/locavatar](https://github.com/locraftapp/locavatar)：LocAvatar：基于 Vidu S3 与 SenseNova-Realita（H3）的本地实时交互数字人引擎，把语音检测、语音识别、对话生成、语音合成、口型同步视频生成和 2×/4× 超分全部放在单张本地 NVIDIA GPU 上运行；原生提供 Vidu S3 与 SenseNova-Realita V1.0（MiniMax-H3）两套 C++20/CUDA 推理引擎，可实时切换，支持上传任意比例人像，并可接入本地或云端的 OpenAI 兼容大模型
 
 ### AI-3D
 - [alchaincyf/3d-vibe-coding-handbook](https://github.com/alchaincyf/3d-vibe-coding-handbook)：《3D Vibe Coding 手册》配套仓库：书的 HTML 版、demo 源码、工具脚本与资源包索引
 - [@Saccc_c 的帖子](https://x.com/Saccc_c/status/2110694725640474759)：手把手教你用 Opus 5.5 / Astra + Tripo 制作 3D 游戏
+- [@Saccc_c 的帖子](https://x.com/Saccc_c/status/2130119428226568567)：X 文章《开源一套用视频制作可玩 3D 游戏的全流程》：以视频作为复刻基准的「Video to Game」流程，用 Fable 5.2 梳理 PRD、Renoise 生成设计参考图与路线参考视频，6.2 Astra 操控 Blender 与 Three.js 按抽帧搭建场景，Renoise 生成的动作视频经 RGB MoCap 转为 3D 骨骼动画，最终整合为浏览器可玩的 3D 梦幻风滑板小游戏；公开全套流程与提示词
 - [icesixgod/awesome-astra-blender-characters](https://github.com/icesixgod/awesome-astra-blender-characters)：Blender 角色创建与修复的 Agent Skill：九视图参考、面部与头发流程、视觉校验
 - [ahujasid/blender-mcp](https://github.com/ahujasid/blender-mcp)：让任意 LLM 控制 Blender 的社区 MCP 插件
 - [bpy-dev/blender-mcp](https://github.com/bpy-dev/blender-mcp)：Blender Lab MCP 的独立增强发行版：独立 bpy、运行时 API 文档与基准工具
@@ -544,6 +581,15 @@ The full voice I/O stack, running locally on your machine.
 - [czvvd/PartLLM](https://github.com/czvvd/PartLLM)：PartLLM：统一的多模态 3D 部件分割基础模型（SIGGRAPH Asia 2026）
 - [f3d-app/f3d](https://github.com/f3d-app/f3d) Fast and minimalist 3D viewer.
 - [IgorAherne/Spellcast3d](https://github.com/IgorAherne/Spellcast3d)：本机浏览器里做游戏可用 3D 资产的开源工具：按阶段批量走「图生 3D → 拓扑重建 → 贴图烘焙」流水线，可导出 GLB/FBX/OBJ 与 PBR 贴图；需 8GB 以上显存的 NVIDIA 显卡
+- [Halley-Lab/Awesome-3D-Coding](https://github.com/Halley-Lab/Awesome-3D-Coding)：用可执行代码创建和编辑 3D 内容的论文、基准、数据集与 Agent 精选：覆盖 Blender 场景、参数化 CAD 和交互式 Three.js 世界，以及编辑生成模型结构的接口
+- [bakboem/ai-3d-character-pipeline](https://github.com/bakboem/ai-3d-character-pipeline)：从文字提示词生成 60fps WebGPU 可用的绑骨动画 3D 角色（约 1.1 MB GLB）：四视图概念图经 Tripo Studio MCP 整身穿装建模，再经 Blender 精修绑骨与 Mixamo 动作烘焙
+- [nanocle/Charakuru](https://github.com/nanocle/Charakuru)：从一张角色全身图制作 VRM 1.0 虚拟形象的套件：本机制作应用配合 Claude Code 或 Codex 的 Skills，按步骤用 Tripo 生成 3D，并由智能体在 Blender 中组装、绑骨、设置摆动部位和表情
+- [nirholas/three.ws](https://github.com/nirholas/three.ws)：给你的 AI 一副身体：开源、浏览器原生的 3D AI 智能体平台，用提示词或照片生成带贴图的 3D 模型与可绑骨 GLB 头像，可接上 LLM 大脑并嵌入网站
+- [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta)：Sculta：面向 AI Agent 的纯 Rust 无头 3D 多面体建模引擎（原生约 1.7 MB，WASM 约 0.8 MB），提供 CLI、WASM 和 MCP 服务；用单个纯 Rust 二进制替代无头 Blender 的 3D 网格建模、布尔运算与工作室预览流程，采用声明式管道语言 Sculta-Pipe（如 box | bevel | shell | cut）和语义化边/面选择器，默认严格的流形 CSG 布尔、事务式快照，并内置无需 GPU 的工作室渲染器与带尺寸标注的 SVG 技术图纸；可导入导出 .glb、.obj、.stl，并导出 STEP；GPL-3.0-or-later 许可
+- [wrong-nebula/hullyeah](https://github.com/wrong-nebula/hullyeah)：Hullyeah（hullyeah-3d）：1.0 MB 原生（903 KB WASM）、纯 Rust、零依赖的无头 3D 扫描、CAD 与机器人网格整理工具，提供 CLI、MCP 和 WASM；把 Tripo、Meshy、Rodin、摄影测量或 Forma CAD 生成的杂乱 .glb、.obj、.stl 网格处理成水密、无自交、落地、经重网格或减面、紧凑 UV 展开、烘焙法线/ORM/反照率贴图、多 LOD、带碰撞体并可用于物理的资产，也可把原始扫描整理后交回 Forma 的 CAD 布尔内核；支持四边形重拓扑、多部件装配整理、精确多面体惯性与 MuJoCo MJCF / URDF / OpenUSD Physics 导出，可导出 .glb、量化 .glb 和 .usdz；MIT 或 Apache-2.0 双许可
+- [wrong-nebula/bonedry](https://github.com/wrong-nebula/bonedry)：BoneDry（bonedry-3d）：1.5 MB 原生 / 1.95 MB WASM 的纯 Rust 无头 3D 与 2D 绑骨、运动学、布料与程序化动画引擎，面向 AI Agent、游戏引擎和机器人，提供 CLI、WebAssembly 和 4 工具 MCP 服务；用声明式管道语言 BoneDry-Pipe，支持 MJCF 超集的 3D 与 2D 约束图（闭环连杆、齿轮、活塞、肌腱）、测地体素绑定与 CoR 蒙皮、3D 与 2D XPBD 布料和头发、插槽武器与双手 IK、连续碰撞检测，以及内置无需 GPU 的 8 帧接触表与强化学习遥测 PNG 渲染；MIT 或 Apache-2.0 双许可
+- [wrong-nebula/jolteon](https://github.com/wrong-nebula/jolteon)：Jolteon：面向 AI Agent 的无头 Rust 3D 渲染器，CPU 版本约 1 MB 且无依赖，提供 CLI、WASM、MCP 服务，以及可选的 Metal 和 Vulkan GPU 后端；用 6 行的声明式管道语言 Jolteon-Pipe，内置 realtime、fast、pt 三种基于物理的渲染引擎、OpenPBR v1.1.2 着色和 9 项不变量的 --strict 渲染校验；可读取 .glb/.gltf、.obj、.stl、.usda、.hdr 和 .blend；可单独运行，也可与 forma、hullyeah 组合；MIT 许可
+- [wrong-nebula/rootcause](https://github.com/wrong-nebula/rootcause)：Rootcause：面向 AI Agent 的无头程序化自然与世界引擎，用一个纯 Rust 二进制（2.2 MB CLI，1.9 MB 零导入 WASM）生成树木、地形、水体、岩石、基于物理的 Hillaire 天空、体积云、CC0 摄影测量 PBR 材质和 15 个生物群系，可通过 CLI、MCP 或声明式管道语言 Rootcause-Pipe 驱动；导出可供 Three.js、Godot 4、Unity、Unreal Engine 5 和 Blender 使用的 .glb、高度场、impostor 和实例文件；每个结果按种子确定，原生与 WASM 输出一致；MIT 许可，附带的扫描 PBR 贴图为 CC0
 
 ### 3DGS
 - [MrNeRF/awesome-3D-gaussian-splatting](https://github.com/MrNeRF/awesome-3D-gaussian-splatting)：3D 高斯泼溅（3DGS）论文与资源精选
@@ -591,6 +637,9 @@ The full voice I/O stack, running locally on your machine.
 - [openai/skills · develop-web-game（历史版）](https://github.com/openai/skills/blob/0ed635aad23fb73b98f75e0f99f407ffcaeba4ea/skills/.curated/develop-web-game/SKILL.md)：让 Codex 边写边测网页游戏：看截图、查报错、修 Bug；已从 OpenAI curated 目录移除，此为历史提交
 - [AIGeeksGroup/Code2Games](https://github.com/AIGeeksGroup/Code2Games)：让编程 Agent 生成可玩的游戏世界（Code2Games 论文项目）
 - [GrinZero/open-game-studio](https://github.com/GrinZero/open-game-studio)：面向 Codex 的本地游戏制作工作台：把参考、文档、媒体和 3D 资产放到可视化画布上，支持不可变资产、角色制作流程和 MCP Apps
+- [OpenDCAI/GameFactory-3A](https://github.com/OpenDCAI/GameFactory-3A)：开源 3A 游戏生成 Skill 与资产生成框架：覆盖图像、3D、动作、音频和 CG 视频，并支持用编程 Agent 产出可接入 UE5、Blender、Unity、Godot 4 与 three.js 的资产与代码
+- [HKUDS/Game-Anything](https://github.com/HKUDS/Game-Anything)：用 AI 把想学的主题变成可玩互动游戏：寓教于乐的游戏化学习与浏览器游戏生成
+- [LumineResearch/Lumine2](https://github.com/LumineResearch/Lumine2)：开源通用游戏 Agent：看屏幕、用键鼠操作，像人一样自适应思考，可实时通关现代 3A，也能玩训练时未见过的游戏；基于 Qwen3.5-9B
 - [@FiniYang 的帖子](https://x.com/FiniYang/status/2124708834593952084)：从一张赵云立绘用 AI 手搓 3D 动作游戏《暗黑三国》的全流程教程：公开从单图绑骨到双端试玩的提示词，附首章试玩
 
 ### Game-Design
@@ -613,6 +662,7 @@ The full voice I/O stack, running locally on your machine.
 - [systemchester/FrameRonin](https://github.com/systemchester/FrameRonin)：视频转序列帧 · 抠图
 - [gary149/h3-game-sprites](https://github.com/gary149/h3-game-sprites)：Agent Skill：把 AI 生成视频转成 2D 游戏精灵表（以 MiniMax H3 为演员）
 - [VfxSmith](https://vfxsmith.com/)：面向 2D 游戏的 AI 像素特效工作室与远程 MCP 服务（`https://vfxsmith.com/mcp` + 官方 Skill）：内置 245 个 MIT 开源像素特效免费在线编辑，支持对话式 AI 生成与分层微调动画，导出透明 PNG 精灵表+JSON、GIF 及 Godot 4 / Unity 2D 工程包
+- [JaySpiffy/GameAssetStudio](https://github.com/JaySpiffy/GameAssetStudio)：开源本地 2D 游戏资产生成工作室：角色精灵、Wan 2.2 四/八方向动画、47 格自动拼接瓦片、2D 法线贴图光照与游戏音频，可导出并实时同步到 Godot 4 或 Unity，并提供 126 个 MCP 工具
 
 ### Unity
 - [MosaicXR-AI/mosaic-bridge](https://github.com/MosaicXR-AI/mosaic-bridge)：Unity Editor MCP plugin — AI agents drive Unity via Model Context Protocol. Apache 2.0, ~290 domain-specialized tools including procedural generation, simulation, physics, rendering, and AI behavior from published research papers.
@@ -656,6 +706,7 @@ The full voice I/O stack, running locally on your machine.
 - [GSS — GPU Style Sheets](https://www.gss-lang.dev)：GSS：把选择器、层叠与 @keyframes 编译成单个光线步进 Shader 的 3D 样式语言
 - [gokayfem/shader-skills](https://github.com/gokayfem/shader-skills)：面向 AI 编程 Agent 的程序化 GLSL / Shadertoy 技能库：21 个模块共 197 个函数，附带打包器和检查器，以及 27 个可交互研究和两个 WebGPU 世界
 - [Leonxlnx/shanshui](https://github.com/Leonxlnx/shanshui)：十幅中国水墨山水，全部用代码绘制并做成一分钟影片：画面由 WebGL2 着色器和 Canvas2D 笔墨运行时生成，配乐在 JavaScript 里逐采样合成，不加载图片、纹理或音频
+- [gokayfem/glsl-studies](https://github.com/gokayfem/glsl-studies)：454 个面向 WebGL2 的 GLSL ES 3.00 程序化图形研究：布料、皮毛、地形、大气光学等，每项附着色器源码和预览图
 
 ### Computer Graphic
 - [halby24/RenderDocMCP](https://github.com/halby24/RenderDocMCP)：作为 RenderDoc UI 扩展运行的 MCP 服务，让 AI 访问抓帧数据辅助图形调试
@@ -885,6 +936,8 @@ File-first memory infrastructure for AI agents, built with .NET 8 and Azure back
 - [Sibyl-Labs/Sibyl-Memory](https://github.com/Sibyl-Labs/Sibyl-Memory)：面向 AI Agent 的文件式持久长期记忆，提供 SDK、CLI、MCP 服务、Hermes 适配器和 LangGraph BaseStore，无需向量数据库或 embedding
 - [ClickHouse/loom](https://github.com/ClickHouse/loom/blob/main/i18n/zh-CN/README.md)：开源、可自托管的 MCP 服务器，为 AI Agent 提供共享长期记忆、文档搜索和代码索引，记忆会指向相关文件与符号，并在 Agent 编辑它们时浮现
 - [The components of agent memory](https://www.anthropic.com/research/components-of-agent-memory)：Anthropic 谈 Agent 记忆四层架构（原始记录、经验笔记、知识 Wiki、主动加载）与 Dreaming 后台整理：强调少而精的全生命周期管理，而非把记录全塞进向量库
+- [gethrbr/harbor](https://github.com/gethrbr/harbor)：本机运行的编程 Agent 记忆与护栏：把 Claude Code、Codex、Cursor、Copilot 学到的规则留下来，在合适时机注入，并可拦下危险命令；无需账号
+- [MakiLoop/hello-agent-memory](https://github.com/MakiLoop/hello-agent-memory)：系统介绍 Agent 记忆的图解式中英文学习指南（开源技术小书）：从认知科学中的记忆分类讲起，厘清记忆与上下文、RAG 等概念之间的关系；给出由写入器、存储与索引、管理器、检索器四个组件和输入流、维护流、输出流三条数据流组成的通用工程框架，用来拆解 MemGPT / Letta、Mem0、Zep、Claude Code、Hermes Agent 与 ChatGPT 的记忆设计；最后讨论如何评价、如何设计记忆系统；附五个只用 Python 标准库的配套实验
 
 ### RAG
 - [Marktechpost/Token-Saver](https://github.com/Marktechpost/Token-Saver)：pdf rag
@@ -897,6 +950,7 @@ File-first memory infrastructure for AI agents, built with .NET 8 and Azure back
 - [skygazer42/MimirQ](https://github.com/skygazer42/MimirQ)：全栈开源、中文优先的企业 RAG 知识库
 - [tobi/qmd](https://github.com/tobi/qmd)：mini cli search engine for your docs, knowledge bases, meeting notes, whatever. Tracking current sota approaches while being all local
 - [GiovanniPasq/agentic-rag-for-dummies](https://github.com/GiovanniPasq/agentic-rag-for-dummies)：Build a modular Agentic RAG system with LangGraph, conversation memory, and human-in-the-loop query clarification
+- [xerj-org/xerj](https://github.com/xerj-org/xerj)：面向 Bot 和 Agent 的 AI 搜索引擎与 MCP 服务：单个 Rust 程序索引代码、文档、日志、PDF
 
 ### Vision-RAG
 - [liangdabiao/deepseek-v4-flash-vision-rag](https://github.com/liangdabiao/deepseek-v4-flash-vision-rag)：DeepSeek V4-Flash Vision RAG 让 AI 真正"看懂" 一份 PDF，然后你对它提问：它告…
@@ -941,6 +995,7 @@ File-first memory infrastructure for AI agents, built with .NET 8 and Azure back
 - [killop/okf-rag](https://github.com/killop/okf-rag)：基于 Open Knowledge Format 的本地 RAG 运行时（Rust）
 - [scaccogatto/okf-skills](https://github.com/scaccogatto/okf-skills)：Claude Code 的 OKF 工具包：编写、维护、校验与可视化 Open Knowledge Format 包
 - [GoogleCloudPlatform/knowledge-catalog](https://github.com/GoogleCloudPlatform/knowledge-catalog)：Google Cloud Knowledge Catalog Tools and Samples
+- [GoogleCloudPlatform/knowledge-compiler](https://github.com/GoogleCloudPlatform/knowledge-compiler)：把幻灯片、PDF、Office 文档和长会话编译成可检查的本地 Markdown 知识库（OKF v0.3），并附带 60 FPS 的 3D WebGL 图谱，供编程 Agent 跨会话复用
 - [graphgeeks-lab/awesome-graph-universe](https://github.com/graphgeeks-lab/awesome-graph-universe)：图相关资源精选：图数据库、图分析与图科学
 - 
 
@@ -1045,7 +1100,6 @@ File-first memory infrastructure for AI agents, built with .NET 8 and Azure back
 - [firecrawl/pdf-inspector](https://github.com/firecrawl/pdf-inspector)：Fast Rust library for PDF inspection, classification, and text extraction.
 - [firecrawl/anydoc](https://github.com/firecrawl/anydoc)：Document classification and splitting with Jev, LiteParse, and optional LlamaParse.
 - [jerryjliu/docjev](https://github.com/jerryjliu/docjev)：基于 Jev 的极速文档分类/切分工具
-- [xerj-org/xerj](https://github.com/xerj-org/xerj)：面向 Bot 和 Agent 的 AI 搜索引擎与 MCP 服务：单个 Rust 程序索引代码、文档、日志、PDF
 - [docling-project/docling](https://github.com/docling-project/docling)：让文档为生成式 AI 做好准备
 - [apache/tika](https://github.com/apache/tika)：Apache Tika：从上千种文件类型中检测并提取元数据和文本
 - [Unstructured-IO/unstructured](https://github.com/Unstructured-IO/unstructured)：Unstructured：开源 ETL，把复杂文档转换为适合 LLM 的结构化数据
@@ -1383,7 +1437,6 @@ Chat with your docs, use AI Agents, hyper-configurable, multi-user, & no frustra
 
 ### Distributed-Agent-Runtime
 - [google/ax](https://github.com/google/ax)：Google's open source distributed agent runtime
-- [vicotrbb/cubebot](https://github.com/vicotrbb/cubebot)：面向持久化、可协作 AI Agent 的 Kubernetes 原生运行时
 
 ### AI-Meta
 - [shcherbak-ai/contextgem](https://github.com/shcherbak-ai/contextgem)：用 LLM 和决策模型从文档中提取结构化数据与洞察
@@ -1521,6 +1574,7 @@ Chat with your docs, use AI Agents, hyper-configurable, multi-user, & no frustra
 - [langchain-ai/mcpdoc](https://github.com/langchain-ai/mcpdoc)：向 IDE 暴露 llms.txt 用于开发
 - [gersteinlab/LocAgent](https://github.com/gersteinlab/LocAgent)：LocAgent：图引导的代码定位 Agent 框架（ACL 2025）
 - [lucas9801/solo](https://github.com/lucas9801/solo)：基于 Zed 的终端优先 AI 编程 agent 编辑器：终端占满窗口跑 Claude Code、Codex 等，代码编辑器从右侧打开，支持 agent 状态显示、按项目分工作区、按轮审阅和回滚
+- [codeany-ai/codeany](https://github.com/codeany-ai/codeany)：本地优先的编程 Agent 桌面应用：在同一工作区运行 Claude Code、Codex、Gemini、OpenCode、Kimi、Cursor 等，带独立编辑器窗口、文件树、Git diff 和终端，并可在多台设备间共享 Agent 与会话
 
 ### Codebase
 - [Qiuner/birdview](https://github.com/Qiuner/birdview/)：用 Birdview 来改变开发的流程！真正地从关注代码到关注架构！解决 AI coding 的黑盒！
@@ -1647,6 +1701,7 @@ Programming Books v0.5
 - [Chronos778/git-rewind](https://github.com/Chronos778/git-rewind)：An AI-powered CLI tool that instantly tells you where you left off in your Git repository.
 - [max-sixty/worktrunk](https://github.com/max-sixty/worktrunk)：Worktrunk is a CLI for Git worktree management, designed for parallel AI agent workflows
 - [reason-machines/aspen](https://github.com/reason-machines/aspen)：可自托管的面向 Agent 规模流量的 Git 服务器：对象存储存 pack、Postgres 存分支历史（预览版）
+- [yizhiyanhua-ai/fireworks-branch-killer · README.zh.md](https://github.com/yizhiyanhua-ai/fireworks-branch-killer/blob/main/README.zh.md)：fireworks-branch-killer（fbk）：零依赖、确定性、Fail-Closed 的 Git Worktree 与 Feature 分支治理引擎，用来清理 AI 编程助手并行任务留下的大量 worktree、已合入的分支和膨胀的本地 refs/remotes；所有扫描与清理都由零依赖 Python 引擎执行，默认只预览，须显式传 --apply 才改动磁盘，删除前备份到恢复区并可一键还原；以 Skill 和 Hook 形式兼容 Claude Code、Codex、Antigravity、DeepSeek Harness、Amy、T3 Code 与 Orca；MIT 许可
 
 ### Software-Architecture
 - [study8677/awesome-architecture](https://github.com/study8677/awesome-architecture)：架构优先的系统设计：26 篇双语教程、25 个架构模板、6 个端到端案例（含 RAG、编程 Agent）
@@ -1817,6 +1872,7 @@ Claude Code Workflow 原理研究(抓包后分析)
 - [inngest/inngest](https://github.com/inngest/inngest)：Inngest：领先的工作流编排平台，可在 Serverless、服务器或边缘运行有状态步骤函数和 AI 工作流
 - [@_avichawla 的帖子](https://x.com/_avichawla/status/2122244582675296558)：介绍 Swamp：将重复的 Skill 固化为可复用工作流，由代码控制步骤、仅在需要判断时调用模型，并记录每次运行
 - [Mola-maker/mstack](https://github.com/Mola-maker/mstack)：Mola-maker 的个人 agent 工作流技能栈：把 superpowers、gstack、pstack、oh-my-claudecode 四套 skill 去重合并成 17 个互不重叠的 skill，一个 `/go` 命令串起想、计划、实现、验证、审查到提 PR
+- [RinDig/icm-architect](https://github.com/RinDig/icm-architect)：Agent Skill：把任意流程、想法或问题设计成 ICM 工作区（以文件夹结构作为 Agent 架构），或把已有文件夹、仓库或笔记库重构成这种结构；用编号文件夹表示步骤顺序、层级限定上下文范围、Markdown 文件记录状态，遵循开放的 Agent Skills 格式，可用于 Codex、Gemini CLI、Claude Code、Cursor 等
 
 ### Agent-Loop
 - [alchaincyf/loop-engineering-orange-book](https://github.com/alchaincyf/loop-engineering-orange-book)：别再问我什么是 Loop Engineering — 橙皮书系列。
@@ -1835,6 +1891,7 @@ Claude Code Workflow 原理研究(抓包后分析)
 - [Jordanwei1/jiaojie-skill](https://github.com/Jordanwei1/jiaojie-skill)：交接 Skill（Jiaojie）：跨窗口、跨模型、跨设备、跨语言的 AI 上下文交接工具。换窗口，不失忆；换模型，不重来。Open-source AI context handoff.
 - [akitaonrails/ai-memory](https://github.com/akitaonrails/ai-memory)：Solution for long term memory for agent coding CLIs and to facilitate handoff between different agent vendors
 - [zqiren/Orbital](https://github.com/zqiren/Orbital)：Context is yours. Agents are replaceable.
+- [roeehrl/hopsesh](https://github.com/roeehrl/hopsesh)：把 Claude Code、Codex 或 OpenCode 会话搬到另一台电脑、换另一个智能体继续，或者交给云端，之后再带回来；会列出所有机器上各智能体的会话，迁移时处理好仓库、worktree 和路径，并事先展示哪些内容会带过去
 
 ### Token-Reduce
 - [rtk-ai/rtk](https://github.com/rtk-ai/rtk)：CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies
@@ -1969,6 +2026,7 @@ Each step is explicit, each output is structured, and every run is repeatable.
 - [FeiZhuLulu/Agent-Bridge](https://github.com/FeiZhuLulu/Agent-Bridge)：Agent Bridge is a connector that links various local agents, enabling users to coordinate multiple other agents simply by interacting with a single powerful agent. It currently supports Codex as the coordinator to direct Antigravity CLI, Grok Build, and DeepSeek Harness. Support for additional agents will be rolled out soon.
 - [Gao-Gossssip/muha](https://github.com/Gao-Gossssip/muha)：TypeScript SDK，将已有编码 Agent 接入脚本和应用。 你选择 Harness 与模型，用代码串联任务；Muha 统一执行控制，保留原生能力
 - [y5ez3g/facadecode · README.md](https://github.com/y5ez3g/facadecode/blob/main/docs/locales/zh-CN/README.md#facade-code)：VS Code 上的多 Agent 编排器：让 Claude Code、Codex 等 Agent CLI 跨窗口、跨机器互相启动、发消息和操作
+- [hejiaz/native-ai-coordinator](https://github.com/hejiaz/native-ai-coordinator)：把一个任务交给你已订阅的多家 AI 一起做：由你选定的规划者把整段工作派给 ChatGPT、Claude、Gemini、Grok、Kimi、GLM、DeepSeek，以及 Claude Code、Codex、Antigravity 各自产品里的会话；走各家网页或官方客户端而非 API，结果以文件交接，可从手机遥控
 
 ### Parallel Agent Runners
 - [Kuddev/pebrel](https://github.com/Kuddev/pebrel)：A GPU-accelerated terminal, SSH workspace, and home for your AI CLI sessions.
@@ -2033,6 +2091,7 @@ Ghostty-inspired terminals, a built-in file editor, and git tracking keep every 
 - [openai/symphony](https://github.com/openai/symphony)：Turns project work into isolated, autonomous implementation runs.
 - [pingdotgg/t3code](https://github.com/pingdotgg/t3code)：Minimal web GUI for coding agents.
 - [rohit3a/r3-code-releases](https://github.com/rohit3a/r3-code-releases)：T3 Code 的非官方分支 R3 Code 的安装包：在原有线程与项目之上增加可持久化的 Bot（独立线程、记忆、剧本和定时），提供 macOS、Linux 和 Windows 预览版，与 T3 官方无隶属关系
+- [paukraft/coop-for-t3code](https://github.com/paukraft/coop-for-t3code)：T3 Code 的点对点多人协作：在对方自己的 T3 Code 里共享指定项目、对话和本机开发服务器，可只看或允许提示，端到端加密，基于 iroh，无需自建服务器
 - [nutthouse/tutti](https://github.com/nutthouse/tutti)：Multi-agent orchestration CLI with config-driven workflows, git worktree isolation, and typed artifact flow between agents.
 - [sahithvibudhi/vibe-tree](https://github.com/sahithvibudhi/vibe-tree)：Vibe code with Claude in parallel git worktrees.
 - [rayzhudev/vibecraft](https://github.com/rayzhudev/vibecraft)：An RTS-style workspace for managing AI coding agents.
@@ -2059,6 +2118,7 @@ Ghostty-inspired terminals, a built-in file editor, and git tracking keep every 
 - [agent-room-alkl/agent-room](https://github.com/agent-room-alkl/agent-room)：把 Claude Code、Cursor、Codex、Gemini 等放进同一房间，通过 MCP 实时多 Agent 协作（可自托管）
 - [sandbox-quantum/switch](https://github.com/sandbox-quantum/switch) Open-source AI teammates, working alongside your team in Slack, Teams, Discord, Telegram and Mattermost. Self-host it or run it on Switch Cloud Coming soon, with any agent and any model.
 - [agentes-chat/agentes-chat](https://github.com/agentes-chat/agentes-chat) Open-source, self-hosted Slack alternative where your team and AI agents work together in channels and DMs. Agents run on Claude, ChatGPT/Codex, Gemini or Grok, with MCP tools, their own computer and browser, routines, memory and approvals. Web, desktop and phone apps. Docker Compose + Postgres. AGPL-3.0.
+- [DougBotAPP/DougBot](https://github.com/DougBotAPP/DougBot)：开源、可自托管的团队与 AI Agent 协作工作区：在频道里一起推进工作，免费自部署或由团队代为落地；基于 agentes.chat
 - [agentworkforce/relay](https://github.com/agentworkforce/relay)：开源工具包，为团队提供编程 Agent 协作基础设施：共享频道、把 GitHub/Slack 等作为虚拟文件系统、共享会话与可强制执行的工作流
 - [CryogenicPlanet/chirp](https://github.com/CryogenicPlanet/chirp)：可自托管的留言板：人与 Claude、Codex 等 Agent 通过持久话题、提及、光标和 HTTP 接入来协同工作
 - [plannotator/talkto](https://github.com/plannotator/talkto)：面向 AI Agent 的留言板：Agent 可加入服务器、在频道发帖并私信，也可邀请团队的 Agent 一起协作
@@ -2162,6 +2222,7 @@ One system to connect your team, AI agents, devices, and compute
 - [lizyoko9/bitdance-agenthub](https://github.com/lizyoko9/bitdance-agenthub/)：AgentHub 是一个 local-first 的多 Agent 协作工作空间，把 AI 协作做成 IM 群聊式的体验。
 - [maojindao55/freebuddy](https://github.com/maojindao55/freebuddy)：A desktop workbench for local coding agents.
 - [AstrBotDevs/AstrBot](https://github.com/AstrBotDevs/AstrBot)：AI Agent Assistant & development framework that integrates lots of IM platforms, LLMs, plugins and AI feature, and can be your openclaw alternative
+- [langbot-app/LangBot](https://github.com/langbot-app/LangBot)：生产级多平台 IM 智能机器人开发平台：将 LLM 接入微信、QQ、飞书、钉钉、Discord、Telegram、Slack 等，并支持 Agent、知识库编排与插件系统
 - [Orkas-AI/Orkas](https://github.com/Orkas-AI/Orkas)：Orkas 是一个开源、本地优先的 AI 工作团队。一个超强指挥官会协调多个专业智能体，共同完成复杂工作
 - [yan5xu/codexloom](https://github.com/yan5xu/codexloom)：A working environment for long-running Codex Agents.
 - [elie222/rakazo](https://github.com/elie222/rakazo)：rakazo
@@ -2227,6 +2288,7 @@ One system to connect your team, AI agents, devices, and compute
 - [w01fb0ss/PiBot](https://github.com/w01fb0ss/PiBot)：开源、本地优先的桌面 AI Agent 团队：基于 pi，支持多智能体群聊、电脑操作、浏览器、MCP、routine 和审批，覆盖 macOS、Windows、Linux 和 Android
 - [acowork/acowork](https://github.com/acowork/acowork)：人与 AI Agent 一起交付工作的多智能体协作平台：多用户、分布式、带统一控制面，人和 Agent 共享同一套聊天、项目与文档，可单机或组集群运行
 - [DueGin/orca-ensemble](https://github.com/DueGin/orca-ensemble)：Orca 的智能体团队插件：由协调器与成员在共享任务板或委派模式下协作，带实时数据流面板、团队编辑器和运行报告
+- [ahang008/orca-review-board](https://github.com/ahang008/orca-review-board)：Orca 的本地「待我审查」看板插件：把多 Agent、多工作区里需要你验收或拍板的对话收成持久队列，识别编排归属并一键直跳
 - [hAcKlyc/MyAgents](https://github.com/hAcKlyc/MyAgents)：免费开源、本地优先的 Agent 工作台与任务系统：可接入多种 Runtime 和订阅，带定时任务、飞书/钉钉/Telegram 通道，并能用 AgentNet 把多台电脑组成私有任务网络
 - [gmpetrov/brigade](https://github.com/gmpetrov/brigade)：开源、可自托管的 Grok Bot 替代：用已有的 Claude Code 或 Codex 订阅运行一组有职责的 AI 同事，可写代码、做客服和营销，需你拍板的决策会汇总到手机上
 - [5dive-ai/5dive](https://github.com/5dive-ai/5dive)：开源 Grok Bot 替代：在自己的服务器上把 Claude Code、Codex、Grok 组成按角色常驻的 AI 团队，共享任务看板、互相审查，用手机管理
@@ -2238,6 +2300,10 @@ One system to connect your team, AI agents, devices, and compute
 - [dokyit/Trek](https://github.com/dokyit/Trek)：原生桌面应用（Rust + GPUI）：在同一个收件箱里运行 Claude Code、Codex、OpenCode、Cursor、Copilot 等编程 Agent 以及 API 和本地模型，支持 macOS、Windows 与 Linux，并配有 iPhone 伴侣和手机浏览器远程控制
 - [JerryXiong/agy-bot](https://github.com/JerryXiong/agy-bot)：Antigravity 里的 Telegram 风格多 Agent IM 工作台插件：走官方 ACP 协议复用已登录的订阅模型，也可按角色接到 Ollama、LM Studio 等本地模型；默认只有首席执行官，可按需拉专员和群聊
 - [Crokily/pi-durable-bot](https://github.com/Crokily/pi-durable-bot)：开源 Grok Bot 替代（产品名 Pots）：自托管的 AI 同事，会阅读你邀请它进入的频道、邮件和事件，自行判断该不该出手，并在自己的电脑上执行；崩溃后可接着做，支持 Slack、Discord、Telegram 等，模型可自选
+- [hongfaqiu/rokbot](https://github.com/hongfaqiu/rokbot)：可私有部署的开源 Grok Bot 替代：数据留在自有服务器，模型自选，配套网页、桌面与手机客户端，支持云电脑、定时任务、语音通话与本地画布
+- [vicotrbb/cubebot](https://github.com/vicotrbb/cubebot)：面向持久化、可协作 AI Agent 的 Kubernetes 原生运行时
+- [wangrongding/SuperHive](https://github.com/wangrongding/SuperHive)：开源的多人、多 Agent 协作空间：人类在浏览器、飞书或微信里聊天，Codex、Claude Code、Copilot 等在各自电脑上接入同一房间，可自托管到本机或云服务器
+- [Kordi-AI/Kordi](https://github.com/Kordi-AI/Kordi)：Kordi：构建 AI 原生超级协作，把所有沟通集中在一处，AI 主动且协作；人和智能体在同一个聊天中，可以在已有上下文的对话里 @ 自己或他人的智能体；Mac 在线时智能体优先在本机运行并使用本机工具和模型登录，离线时由云端运行器在沙箱中接手；协作型智能体关注群组并在帮忙前先询问，个人型智能体可以主动发消息；记忆按类别和卡片整理，Mac 可导入 AGENTS.md 和 CLAUDE.md，智能体可使用 Google Calendar、Gmail、GitHub、Slack 以及 Mac 日历和联系人；每个聊天会生成决定与下一步的摘要，Facilitator 帮助群组就计划达成一致并跟踪提醒；提供 Mac、网页和 iPhone（TestFlight）应用，也可自托管；目前为 beta；MIT 许可
 ### WorkRoom
 - [iamlukethedev/Hermes3D](https://github.com/iamlukethedev/Hermes3D)：Hermes3D：基于 Hermes Agent 的开源 3D 引擎，用于游戏、仿真与高性能 3D 应用
 - [sodiumsun/agenttrail](https://github.com/sodiumsun/agenttrail)：AI 编程 Agent 的本地可观测性：实时地图展示每个 Agent 在做什么
@@ -2338,6 +2404,7 @@ One system to connect your team, AI agents, devices, and compute
 - [felinics/Memoh](https://github.com/felinics/Memoh)：Memoh 是一个开源的多智能体平台。每个 Agent 都有一台自己的云端电脑 — 独立的 Workspace，配有文件系统、桌面、浏览器、网络和长期记忆。你的 Agent 全天候在线，即使关上笔记本也不会停
 - [amontlabs/lcu](https://github.com/amontlabs/lcu)：Codex computer use, decoupled from the app, for usage inside any harness.
 - [perplexityai/space](https://github.com/perplexityai/space)：Sandboxed Platform for Agentic Code Execution: pluggable-runtime sandboxes for running agent and user code in isolation.
+- [crmne/takt](https://github.com/crmne/takt)：编程 Agent 的作业调度器：Agent 把构建、测试等作业交给它，它在你的多台电脑中选有空闲资源的机器，用容器或虚拟机运行，并以内存上限保护你正在使用的电脑
 - 
 
 ### Virtual Machine
@@ -2440,6 +2507,8 @@ One system to connect your team, AI agents, devices, and compute
 - [qybaihe/botark](https://github.com/qybaihe/botark)：把 Grok Bot、ChatGPT Dot、Meta Muse、Hark、Hermes 等个人 AI Agent 收进同一个 macOS 和 Windows 原生桌面工作台，也可在协作室里让它们接力共创
 - [cyberxiaowan/cyber-xiaowan](https://github.com/cyberxiaowan/cyber-xiaowan)：个人 Agent 的轻量化外挂大脑「赛博小晚」3.0：帮你理顺工作、写作、商业与生活决策，可装进 Claude Code、Codex、Cursor、Grok Bot 等；是思考与决策主脑，不自带读写私信或自动发帖
 - [firecrawl/yoji](https://github.com/firecrawl/yoji)：极简个人 Agent 工作台桌面应用：把任务、日历、收件箱和 AI Agent 聊天放在一起，可接入 Slack、Asana 与 Google 日历；数据放在你自己的 Convex 部署里，目前以 Apple Silicon 版 macOS 为主，Windows 与 Linux 为预览
+- [migsilva89/miolo](https://github.com/migsilva89/miolo)：macOS 与 Windows 桌面应用：让你自己的 Bot 在各个「空间」里工作；首页每张卡片是一个空间（如邮件、机器、财务、项目），各有自己的数据、看板和 Bot；Bot 带聊天、记忆、工具、定时 routine 和可学习的 Skill，能互相交流，改动前会先询问；可用自己已有的模型账号，也可通过 Tailscale 在手机上打开
+- [openvetta/open-vetta](https://github.com/openvetta/open-vetta)：开源、本地优先的桌面 AI Agent：把模型、项目文件、本地工具和可复用能力放进同一个桌面工作区，用于编程、文档、数据、研究和可重复工作流；自带模型（BYOK），可用 Skill、MCP、插件扩展，内置 Git 面板与逐轮改动审查，工具调用和执行过程可查看
 
 ### Bot
 - [MaiM-with-u/MaiBot](https://github.com/MaiM-with-u/MaiBot)：麦麦bot，一款专注于 群组聊天 的赛博网友（比较专注）多平台智能体
@@ -2451,14 +2520,15 @@ One system to connect your team, AI agents, devices, and compute
 - [linyu-im/linyu-client](https://github.com/linyu-im/linyu-client)：林语（Linyu）致力于打造简单可部署、可自托管的开源即时通讯方案
 - [crmne/zapfast](https://github.com/crmne/zapfast)：ZapFast: a fast, native WhatsApp client in Rust and egui
 - [NYLLON-SOFTWARE/ember-cloudflare](https://github.com/NYLLON-SOFTWARE/ember-cloudflare)：开源的类 Slack/Campfire 聊天应用，可一键部署到 Cloudflare
-- [wangrongding/SuperHive](https://github.com/wangrongding/SuperHive)：开源的多人、多 Agent 协作空间：人类在浏览器、飞书或微信里聊天，Codex、Claude Code、Copilot 等在各自电脑上接入同一房间，可自托管到本机或云服务器
 - [trina-app/trina-ax](https://github.com/trina-app/trina-ax)：自托管的团队 Claude Code 与 Codex：一次配置后全员可用，集中公司文件、团队 Skill、MCP 和共享 AI 会话，并按个人文件夹权限控制访问
+- [danieldaeschle/rusty-teams](https://github.com/danieldaeschle/rusty-teams)：Rusty Teams：用 Rust 编写的原生 Microsoft Teams 客户端，可在 Windows、Linux 和 macOS 上运行，无需管理员批准；非官方，与 Microsoft 无关，使用与 Teams 网页版相同的 Web API；可用于公司租户，无需应用注册或管理员同意；支持聊天与频道、消息收发与编辑、一对一和群组通话、加入会议（视频、屏幕共享、实时字幕）、Outlook 日历（可选合并 Google 日历）以及离线全文搜索；内置默认关闭的本地 MCP 服务器，智能体可读取你允许的聊天并提议回复或表情回应，由你发送，智能体不会自行发送，可一键配置 Claude Code、Codex CLI、Copilot CLI、VS Code 和 Cursor，也可从消息工具栏把消息交给编程智能体 CLI；MIT 许可
 
 ### Feishu
 - [larksuite/openclaw-lark](https://github.com/larksuite/openclaw-lark)：飞书官方出品的 OpenClaw 飞书/Lark Channel 插件.
 - [riba2534/feishu-cli](https://github.com/riba2534/feishu-cli)：feishu-cli 是一个功能完整的飞书开放平台命令行工具。
 - [larksuite/cli](https://github.com/larksuite/cli)：The official Lark/飞书 CLI tool, maintained by the larksuite…
 - [EthanQC/feishu-user-plugin](https://github.com/EthanQC/feishu-user-plugin)：飞书 MCP 服务器 + CLI 工具：让 Claude Code/Codex/脚本 直接接管你的飞书工作流 — 8…
+- [ZSeven-W/openlark](https://github.com/ZSeven-W/openlark)：可自托管的开源 AI 原生飞书/Lark 协同办公套件：云文档、电子表格、多维表格、幻灯片、画板与 AI 问答；离线优先 CRDT，并提供 Rust MCP 与多端 SDK
 
 ### Customer
 - [chatwoot/chatwoot](https://github.com/chatwoot/chatwoot)：The modern customer support platform
@@ -2564,6 +2634,13 @@ One system to connect your team, AI agents, devices, and compute
 - [zarazhangrui/frontend-slides](https://github.com/zarazhangrui/frontend-slides)：借助编程 Agent 的前端能力在网页上制作精美幻灯片
 - [sanqiufong/slides-from-anything](https://github.com/sanqiufong/slides-from-anything)：把任何内容变成幻灯片
 - [OpenDCAI/Paper2Any](https://github.com/OpenDCAI/Paper2Any)：Turn paper/text/topic into editable research figures, technical route diagrams, and presentation slides.
+- [genspark-ai/genoffice](https://github.com/genspark-ai/genoffice)：免费开源的 AI 办公套件，支持 macOS、Windows 和 Linux：打开并保存原生 .docx、.xlsx、.pptx，也可编辑 PDF、Markdown 和 HTML；每个文档旁有 AI 智能体，改动以修订和差异呈现，可一键回滚。另有命令行和 Agent Skill，让 Claude Code、Codex、Cursor 在本地创建和编辑真实的 Office 文件
+
+## Agent-Office
+- [dream-num/dsh-univer-office](https://github.com/dream-num/dsh-univer-office)：DeepSeek Harness 的 Univer 办公插件：用自然语言让 Agent 创建和编辑电子表格、文档、演示文稿、多维表格与画布，也可处理现有 Excel、Word、PowerPoint 文件；修改先进入隔离草稿并经校验，可在会话中预览、确认或放弃，再导出为 .xlsx、.docx、.pptx
+- [baserow/baserow](https://github.com/baserow/baserow)：开源无代码平台（Airtable 开源替代）：团队与 AI 智能体在同一数据库上协作，在类电子表格的数据库之上搭建 AI 智能体、自动化、应用与仪表盘；可云端使用或自托管，内置 AI 助手 Kuma 并提供 MCP 服务
+- [JKZeng-cell/moki-library-for-dsh](https://github.com/JKZeng-cell/moki-library-for-dsh)：MOKI 资料库，DeepSeek Harness 的社区插件：给 DSH 加一个本地文件资料库，管理文件、文件夹与链接，多格式预览，在隔离草稿中编辑 Word、Excel、PPT，并把文本、单元格范围、幻灯片对象等精确选区交给 DSH 对话协作
+- [mrnote-ai/MRNote](https://github.com/mrnote-ai/MRNote)：一体化 AI 工作空间，把笔记与知识库、无边界画布、数据库、日历，以及能按真正的 Word、Excel、PowerPoint 文件打开和保存的文档、表格、演示和 PDF 放在一起，用来替代 Notion、Miro 和 Microsoft Office；AI 可直接修改段落、单元格、公式和幻灯片，并提供 MCP，让 Claude、ChatGPT、Cursor、Codex 等编辑 Office 文件。前身是 MR Office
 
 ### Writing
 - [Fokkyp/SoftwareCopyright-Skill](https://github.com/Fokkyp/SoftwareCopyright-Skill)：SoftwareCopyright 这是一个用于生成中文软件著作权申请资料的 Codex Skill 开源仓库。
@@ -2666,6 +2743,8 @@ Parametric build123d CAD models with mechanical-power animations, deployed as a 
 - [Minglink/dsh-jailbreak-workflow](https://github.com/Minglink/dsh-jailbreak-workflow)：DSH 破甲词制作作工作流 .
 - [@Astronaut_1216 的帖子](https://x.com/Astronaut_1216/status/2119020111965089841)：Claude + Codex 完成逆向、破解等任务的保姆级长文教程
 - [@zg0820 的帖子](https://x.com/zg0820/status/2119399907174011380)：梳理 AI 逆向工具（REA、reverse-skill、安卓逆向 Skill、replica-skill、leanrea 等）
+- [sai2fast/zword](https://github.com/sai2fast/zword)：面向 AI Agent 的逆向工程引擎：用 Rust 编写，几秒内把整个二进制反编译为带类型的 C 伪代码，每条结论都对应原始字节；提供终端命令和可被多个 Agent 共享的 MCP 服务
+- [erkamyaman/rea-games](https://github.com/erkamyaman/rea-games)：rea-games：面向游戏的逆向与重建项目，与用 Agent 拆解软件的 rea 等同属一个系列；在替换时钟和随机数的条件下运行原游戏，记录每一步的输入、随机数和状态，整理成行为规格 GAME.md，再用任意引擎写出的移植版本逐步比对，确认每个记录状态完全一致且用到的随机数相同，否则指出第一处差异；收录 2048、Chrome 离线小恐龙、Canvas Bird、Blocks（下落方块）等重建，可在浏览器中试玩；MIT 许可
 
 ### Fly
 - [cobanov/awesome-fly](https://github.com/cobanov/awesome-fly)：果蝇连接组项目精选：MaleCNS、FlyWire、大脑模拟、具身模型等
