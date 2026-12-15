@@ -1382,6 +1382,7 @@ Chat with your docs, use AI Agents, hyper-configurable, multi-user, & no frustra
 - [disler/durable-pi](https://github.com/disler/durable-pi)：Durable Pi 试验场与 Agent 网络：持久、跨设备的 Agent，提供 Web 与终端客户端
 - [mavam/pi-agents](https://github.com/mavam/pi-agents)：为 Pi 提供持久、具名的 Agent：委派任务、组成图并观察它们工作
 - [nicobailon/pi-better](https://github.com/nicobailon/pi-better) /better rewrites your prompt with Felix Rieseberg's "Depth" prompt, using your real code and files, and puts it in your input box
+- [hirak99/pi-arnab-extensions](https://github.com/hirak99/pi-arnab-extensions)：pi-arnab-extensions：运行一组各自承担固定职责的 Pi 智能体团队的 Pi 扩展合集；给负责人（lead）一个目标，由它与其他智能体协调，需要决策时再由你介入；消息可以引导正在工作的智能体，也可以让空闲的智能体开始一轮，消息与回复保存在本地，协调不依赖终端或浏览器保持打开；包含 Agentic Team（注册智能体、发现队友，发送私信、线程回复或广播）、Background Jobs（在后台运行命令，不让智能体停在工具调用中）、Watch（外部条件变化时通知智能体）、Compact At（设置上下文压缩目标，未设置前不生效），可选 Team Console（自托管 Web 界面，可聊天、查看工具调用、审核请求，查看任务、监视项与用量）和 Discord Remote（从 Discord 与智能体聊天并引导它们）；原创包 Apache-2.0 许可，修改过的 Discord Remote 分支为 MIT 许可
 
 ### Git-Agent
 - [open-gitagent/gitagent](https://github.com/open-gitagent/gitagent)：A universal git-native AI agent framework. Your agent lives inside a git repo — identity, rules, memory, tools, and skills are all version-controlled files.

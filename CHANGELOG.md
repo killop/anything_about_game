@@ -2,7 +2,7 @@
 
 ## 2026-12-15
 
-本批用户发来 1 条 URL：新增 1 条（README.md「Animation」下的「Animation-Controller」）。去重跳过 0 条。无失效链接。随后用户又发来 1 条 URL：新增 1 条（README.md「Modeling」下的「Hair」）。去重跳过 0 条。无失效链接。随后用户要求把 wangrongding/SuperHive 挪到「IM-Agent-Swarm && Control-Plane && Bot」下面。它原先在 AI.md「IM」，已移到该节末尾，不另计为新增。随后用户又发来 1 条 URL：roeehrl/hopsesh 新增 1 条（AI.md「Agent-HandOff」）。随后用户又发来 1 条 URL：maxliebscher/weedsjs 新增 1 条（README.md「Scenes」下的「Tree/Vegetation/Grass」）。随后用户又发来 19 条 URL：新增 16 条（AI.md 14 条、README.md 2 条）；去重跳过 2 条；另有 1 条（@longhaiqwe123 的育儿帖子）与游戏、AI、量化都不相关，三个笔记文件中都没有合适的已有分类，未收录，待用户决定。随后用户又发来 1 条 URL：atemoyacode-sudo/i-See-through 新增 1 条（AI.md「Spine-Animation」）。随后用户又发来 1 条 URL：vonzoxo/pandeer-chan-live2d-studio 新增 1 条（AI.md「Spine-Animation」）。随后用户又发来 7 条 URL：新增 7 条（AI.md 7 条：wrong-nebula 的 sculta、hullyeah、bonedry、jolteon、rootcause 5 条放在「AI-3D」，Kordi-AI/Kordi 放在「IM-Agent-Swarm && Control-Plane && Bot」，rotejin/Keshin2D 放在「Spine-Animation」）；去重跳过 0 条。随后用户又发来 1 条 URL：danieldaeschle/rusty-teams 新增 1 条（AI.md「IM」）；去重跳过 0 条。
+本批用户发来 1 条 URL：新增 1 条（README.md「Animation」下的「Animation-Controller」）。去重跳过 0 条。无失效链接。随后用户又发来 1 条 URL：新增 1 条（README.md「Modeling」下的「Hair」）。去重跳过 0 条。无失效链接。随后用户要求把 wangrongding/SuperHive 挪到「IM-Agent-Swarm && Control-Plane && Bot」下面。它原先在 AI.md「IM」，已移到该节末尾，不另计为新增。随后用户又发来 1 条 URL：roeehrl/hopsesh 新增 1 条（AI.md「Agent-HandOff」）。随后用户又发来 1 条 URL：maxliebscher/weedsjs 新增 1 条（README.md「Scenes」下的「Tree/Vegetation/Grass」）。随后用户又发来 19 条 URL：新增 16 条（AI.md 14 条、README.md 2 条）；去重跳过 2 条；另有 1 条（@longhaiqwe123 的育儿帖子）与游戏、AI、量化都不相关，三个笔记文件中都没有合适的已有分类，未收录，待用户决定。随后用户又发来 1 条 URL：atemoyacode-sudo/i-See-through 新增 1 条（AI.md「Spine-Animation」）。随后用户又发来 1 条 URL：vonzoxo/pandeer-chan-live2d-studio 新增 1 条（AI.md「Spine-Animation」）。随后用户又发来 7 条 URL：新增 7 条（AI.md 7 条：wrong-nebula 的 sculta、hullyeah、bonedry、jolteon、rootcause 5 条放在「AI-3D」，Kordi-AI/Kordi 放在「IM-Agent-Swarm && Control-Plane && Bot」，rotejin/Keshin2D 放在「Spine-Animation」）；去重跳过 0 条。随后用户又发来 1 条 URL：danieldaeschle/rusty-teams 新增 1 条（AI.md「IM」）；去重跳过 0 条。随后用户又发来 1 条 URL：hirak99/pi-arnab-extensions 新增 1 条（AI.md「PI」）；去重跳过 0 条。
 
 相对当前 HEAD（7b0efbe，2026-12-04 15:09，Asia/Shanghai，Merge pull request #55 from seraseraqqq/add-vfxsmith-2d-vfx）本次写入后未提交的是 AI.md、CHANGELOG.md、README.md、Quantification。
 
@@ -74,6 +74,9 @@
 **IM**
 - [danieldaeschle/rusty-teams](https://github.com/danieldaeschle/rusty-teams)：Rusty Teams：用 Rust 编写的原生 Microsoft Teams 客户端，可在 Windows、Linux 和 macOS 上运行，无需管理员批准；非官方，与 Microsoft 无关，使用与 Teams 网页版相同的 Web API；可用于公司租户，无需应用注册或管理员同意；支持聊天与频道、消息收发与编辑、一对一和群组通话、加入会议（视频、屏幕共享、实时字幕）、Outlook 日历（可选合并 Google 日历）以及离线全文搜索；内置默认关闭的本地 MCP 服务器，智能体可读取你允许的聊天并提议回复或表情回应，由你发送，智能体不会自行发送，可一键配置 Claude Code、Codex CLI、Copilot CLI、VS Code 和 Cursor，也可从消息工具栏把消息交给编程智能体 CLI；MIT 许可
 
+**PI**
+- [hirak99/pi-arnab-extensions](https://github.com/hirak99/pi-arnab-extensions)：pi-arnab-extensions：运行一组各自承担固定职责的 Pi 智能体团队的 Pi 扩展合集；给负责人（lead）一个目标，由它与其他智能体协调，需要决策时再由你介入；消息可以引导正在工作的智能体，也可以让空闲的智能体开始一轮，消息与回复保存在本地，协调不依赖终端或浏览器保持打开；包含 Agentic Team（注册智能体、发现队友，发送私信、线程回复或广播）、Background Jobs（在后台运行命令，不让智能体停在工具调用中）、Watch（外部条件变化时通知智能体）、Compact At（设置上下文压缩目标，未设置前不生效），可选 Team Console（自托管 Web 界面，可聊天、查看工具调用、审核请求，查看任务、监视项与用量）和 Discord Remote（从 Discord 与智能体聊天并引导它们）；原创包 Apache-2.0 许可，修改过的 Discord Remote 分支为 MIT 许可
+
 ### 去重跳过
 
 - [haskaomni/koma-rig](https://github.com/haskaomni/koma-rig)：已在 AI.md「Spine-Animation」（sayaka-aiart/Live2D-Parts-Splitter 后）；2026-12-10 已新增。
@@ -101,6 +104,7 @@
 - Kordi-AI/Kordi 是人和智能体在同一聊天中协作的通讯应用（Mac、网页、iPhone，可自托管），放在 AI.md「### IM-Agent-Swarm && Control-Plane && Bot」末尾，接在 wangrongding/SuperHive 之后、「### WorkRoom」之前；该节已收录 block/buzz（人和 AI Agent 共用房间的可自托管工作空间）、SuperHive 等多 Agent 协作空间。其他可选位置是 AI.md「### IM」或「### Enterprise-Work」。
 - rotejin/Keshin2D（化身 2D）是让角色立绘在浏览器里动起来的 2D 虚拟形象，与 Live2D 类工具相似，按以往放置习惯放在 AI.md「### Spine-Animation」末尾，接在 vonzoxo/pandeer-chan-live2d-studio 之后、「### Digital-Human & Live2D」之前。AI.md 第 511 行的 sa2kiryo/Keshin2D-Unlimited 说明自己基于 rotejin/Keshin2D，但 rotejin/Keshin2D 的链接本身此前未收录，因此不算重复。另一个可选位置是 AI.md「### Digital-Human & Live2D」。
 - danieldaeschle/rusty-teams（Rusty Teams）是用 Rust 编写的原生 Microsoft Teams 桌面客户端（Windows、Linux、macOS），主要功能是聊天、频道、通话、会议和日历，内置默认关闭的本地 MCP 服务器，让智能体读取你允许的聊天并提议回复，放在 AI.md「### IM」末尾，接在 trina-app/trina-ax 之后、「### Feishu」之前；该节已收录 crmne/zapfast（用 Rust 和 egui 编写的快速原生 WhatsApp 客户端）等即时通讯客户端。另一个可选位置是 AI.md「### IM-Agent-Swarm && Control-Plane && Bot」，但那里收录的是人和多个智能体共用的协作空间，而 rusty-teams 的核心是 Teams 客户端。
+- hirak99/pi-arnab-extensions 是 Pi 编程智能体的扩展合集，用于运行一组各自承担固定职责的 Pi 智能体团队（智能体之间发消息协调，附带后台任务、条件监视、上下文压缩设置，以及可选的 Team Console 网页界面和 Discord 远程控制），放在 AI.md「### PI」末尾，接在 nicobailon/pi-better 之后、「### Git-Agent」之前；该节已收录 nicobailon/pi-messenger（pi 编程 Agent 的多 Agent 通信扩展）、nicobailon/pi-intercom（跨会话通信扩展）、mavam/pi-agents（为 Pi 提供持久、具名的 Agent）等 Pi 扩展。另一个可选位置是 AI.md「### Multi-Agent Swarms」，但那里收录的是通用的多智能体系统，而 pi-arnab-extensions 专属于 Pi。
 
 ### 位置调整
 
