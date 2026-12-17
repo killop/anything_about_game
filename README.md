@@ -1007,6 +1007,7 @@ Table of Contents
 - https://www.edius.net/
 - [mocha](https://borisfx.com/products/mocha-pro)
 - [Davinci Resolve](http://www.blackmagicdesign.com/products/davinciresolve/) DaVinci Resolve 16 is the world’s only solution that combines professional 8K editing, color correction, visual effects and audio post production all in one software tool! You can instantly move between editing, color, effects, and audio with a single click. DaVinci Resolve Studio is also the only solution designed for multi user collaboration so editors, assistants, colorists, VFX artists and sound
+- [SpokesX Video Bitrate & File Size Calculator](https://www.spokesx.com/tools/video-bitrate-file-size-calculator) Free zero-upload browser calculator for target video bitrate (Mbps), Bits-Per-Pixel (BPP) presets, H.264/H.265/VP9/AV1 file size (MB/MiB), platform re-encode limits, and local `ffmpeg -movflags +faststart` commands, no signup. 免费免登录在线视频码率、BPP 画质、编码体积与 FFmpeg 参数计算器。
   
 
 #### Modeling
