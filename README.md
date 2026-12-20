@@ -1091,6 +1091,7 @@ Table of Contents
  - https://github.com/YUANZHUO-BNU/metahuman_overview
  - https://github.com/Lingotion/lingotion-thespeon-unity Lingotion Thespeon is an on-device AI engine designed to generate real-time character acting and voiceovers
  - https://github.com/datascale-ai/opentalking 面向实时对话的开源数字人产线：LLM、TTS、WebRTC、角色音色与可插拔模型后端
+ - https://github.com/kirill01212/humagen Humagen: procedural character generator for Unity 6 that builds clothed, rigged adult humanoid characters from height, BMI, muscle and frame, a face with 60 morph fields, four hairstyles and clothing fitted to each body, in the editor or at runtime (GPL-3.0-only, commercial license for closed-source games)
 ##### Unity 官方教程及开发者经验分享：
 1. 《Enemies》制作秘诀 https://www.bilibili.com/video/BV1zS4y1P7jC/
 2. Unity China HairFX 毛发系统使用说明 https://learn.u3d.cn/tutorial/Unity-HairFX-Tutorial  
