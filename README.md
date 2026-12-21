@@ -6043,6 +6043,7 @@ Showing off the power of shader properties in Unity
 - [unity-rrt](https://github.com/markus-exler/unity-rrt)
 - [RecastSharp](https://github.com/ryancheung/RecastSharp) dotnet 6 port of the C++ recastnavigation library. 
 - [DotRecast](https://github.com/ikpil/DotRecast) C# Recast & Detour is a navigation mesh toolkit for games, Unity3D and servers.
+- [OnePath](https://recursiveai.org/onepath/) Pathfinding and navigation for .NET in C#: grids with A*, JPS and Theta*, graphs, navmeshes built from tile maps or level geometry, and ORCA crowds, bit-identical on every platform. ([repo](https://github.com/recursive-ai-oss/onepath-csharp))
 - https://github.com/recastnavigation/recastnavigation
 - https://github.com/KimHeeRyeong/SphereNavigation
 - https://github.com/idbrii/unity-navgen
