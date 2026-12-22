@@ -6162,6 +6162,7 @@ Showing off the power of shader properties in Unity
 - https://github.com/GarrettGunnell/CS2-Smoke-Grenades
 - https://github.com/Reguluz/HeightExponentialFog
 - https://github.com/mkwozniak/mangofogunity
+- [WebGPU storm clouds](https://github.com/anriku-ventures/webgpu-storm-clouds) Volumetric clouds and lightning in the browser with WebGPU and WGSL
 #### Volumetric Mesh
 -  [volumetric Mesh ](https://assetstore.unity.com/packages/templates/systems/clayxels-165312) Clayxels is an interactive volumetric toolkit to sculpt models in editor and in game
 #### Editor
