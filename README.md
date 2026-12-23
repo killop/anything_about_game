@@ -1260,6 +1260,7 @@ Table of Contents
 - [ImageViewer](https://github.com/kopaka1822/ImageViewer) HDR, PFM, DDS, KTX, EXR, PNG, JPG, BMP image viewer and manipulator 
 - [hdrview](https://github.com/wkjarosz/hdrview) hdrview
 - [hdrihaven](https://hdrihaven.com/)
+- [SpriteSheetGen](https://spritesheetgen.com/sprite-sheet-cutter/) - Free in-browser sprite sheet cutter and packer that also writes TexturePacker JSON
 * [texturepacker](https://www.codeandweb.com/texturepacker)
 * [spriteuv](https://www.spriteuv.com/)
 * [UnityPackedColor](https://github.com/Leopotam/UnityPackedColor) Packer for already packed textures at unity game engine - up to 3 times less space.
