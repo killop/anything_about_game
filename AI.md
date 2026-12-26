@@ -801,6 +801,7 @@ The full voice I/O stack, running locally on your machine.
 - [zjwzcx/Awesome-Astra-Embodied-AI](https://github.com/zjwzcx/Awesome-Astra-Embodied-AI)：GPT-6 Astra with embodied AI / robotics workflows and demos.
 
 - [Genesis-Embodied-AI/genesis-world](https://github.com/Genesis-Embodied-AI/genesis-world)：Genesis World is a simulation platform for physical AI developments.
+- [abdumutalipabay0/itwalks](https://github.com/abdumutalipabay0/itwalks)：itwalks：可以自己 3D 打印的十二舵机机器狗，尺寸全在一个参数化 Python 文件里，步态在 MuJoCo 仿真中搜索得到；在[网页](https://abdumutalipabay0.github.io/itwalks/)里可以推它、朝它扔球
 
 ### LLM-Interface & Router
 - [BerriAI/litellm](https://github.com/BerriAI/litellm)：极速轻量 AI 网关（Rust 核心），以 OpenAI 格式调用 100+ LLM API，含成本追踪与负载均衡
