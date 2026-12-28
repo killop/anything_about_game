@@ -939,6 +939,7 @@ Table of Contents
 - [animation-library](https://github.com/readyplayerme/animation-library)
 - [Gridwright Studio](https://gridwright.store/) - Pixel-art game asset packs (tilesets, characters, UI, icons, effects, isometric, music and SFX) for any engine, with free samples and free tool editions; full library by subscription.
 - [CSAF Core Systems Asset Factory](https://csaf.itch.io/) itch.io catalogue of game assets: tilesets, sprite packs, sound effects, music, UI kits, PSX low poly 3D characters and engine plugins, with free samplers (made with AI assisted tools, disclosed on every page)
+- [World Pixel UI](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker) Pixel UI packs for Godot 4.3+ and RPG Maker MZ/MV, with free samples, a Godot demo and 100 free icons (AI assisted: drawn by Python scripts written with LLM help, no image model); full packs are paid.
 
 ## Game-Design-Tool
 #### Collection
