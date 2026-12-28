@@ -933,6 +933,7 @@ Table of Contents
 - http://www.gamedev.net/classifieds - GameDev.net 工作版块。
 - http://forum.deviantart.com/jobs/ - 太多具有才华的人了，不过许多都没有游戏工作经历，但还是一个值得看看的地方。只针对有酬劳的工作。
 - https://www.3dmodelscc0.com/ - Public domain 3D Models.
+- [Horrd](https://horrd.com/models/small-glb/) - 单个文件小于 2 MB 的 CC0 3D 模型，可按 GLB 文件大小和三角面数筛选。
 - https://polyhaven.com/
 - [Classic-Sponza](https://github.com/Unity-Technologies/Classic-Sponza) Unity remaster of the classic Sponza scene.
 - [objaverse.allenai](https://objaverse.allenai.org/) Objaverse is a Massive Dataset with 800K+ Annotated 3D Objects
