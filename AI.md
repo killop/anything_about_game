@@ -653,6 +653,7 @@ The full voice I/O stack, running locally on your machine.
 - [omer-metin/skills-for-antigravity · game-ui-design](https://github.com/omer-metin/skills-for-antigravity/tree/main/skills/game-ui-design)：菜单、血条、背包等游戏界面设计 Skill
 - [pluginagentmarketplace/custom-plugin-game-developer · game-design-theory](https://github.com/pluginagentmarketplace/custom-plugin-game-developer/tree/main/skills/game-design-theory)：玩法、难度与奖励设计 Skill，解决“能跑但不好玩”
 - [gamedev-skills/awesome-gamedev-agent-skills · game-feel](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/main/skills/disciplines/game-feel)：打击反馈、屏幕震动、音效等游戏手感 Skill
+- [CAUSAL FABRIC](https://www.agensi.io/bundles/causal-fabric-npc-simulation-emergent-narrative-design)：Paid agent-skill bundle for Claude Code, Cursor and Codex: NPC relationships, traits and memories, deterministic social simulation, and branching quests with persistent consequences
 
 ### 2D-Game
 - [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge)：Agent Skill for generating 2D sprite sheets and map, transparent PNG frames, and animated GIFs from prompts
