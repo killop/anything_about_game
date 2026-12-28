@@ -3515,6 +3515,7 @@ instrumentation, switch-contexts, sampling, GPU counters.
 - https://github.com/rybbit-io/rybbit Rybbit - open-source and privacy-friendly alternative to Google Analytics that is 10x more intuitive.
 - https://github.com/matomo-org/matomo Web & app analytics for teams who demand accuracy
 - https://github.com/plausible/analytics Simple, open source, lightweight and privacy-friendly web analytics alternative to Google Analytics.
+- [MetaBuff](https://metabuff.dev) Free browser logbook for Steam launches: shows which weeks of your own Steamworks wishlist or sales CSV stand out from your game's usual week. No account, and the file is not uploaded.
 #### GPU
 
 - https://github.com/taptap/render-doctor
