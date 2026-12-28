@@ -2916,6 +2916,7 @@ A simple to use TCP and UDP networking library for .NET. Compatible with Unity
 * [Agen](http://2dengine.com/page.php?p=features) - Cross-Platform framework for making 2D games with Lua, compatible iOS, Mac and Windows devices.
 * [Allegro](http://liballeg.org/) - Allegro 4 & 5 are cross-platform, open source, game programming libraries, primarily for C and C++ developers. :o2:
 * [AndEngine](http://www.andengine.org) - 2D Android Game Engine :o2:
+* [ApkPy](https://github.com/apkpy-project/repo-apkpy) - An open-source framework for making native Android apps in Python. An app can also have a 2D or 2.5D game, with starter games and a visual editor. :o2:
 * [Bacon2D](http://bacon2d.com/) - A framework to ease 2D game development, providing ready-to-use QML elements representing basic game entities needed by most of games. :o2:
 * [Bladecoder](https://github.com/bladecoder/bladecoder-adventure-engine) - Classic point and click adventure game engine and editor. :o2:
 * [Box2D](https://box2d.org/) - A 2D Physics Engine for Games. :o2:
