@@ -663,6 +663,7 @@ The full voice I/O stack, running locally on your machine.
 - [systemchester/FrameRonin](https://github.com/systemchester/FrameRonin)：视频转序列帧 · 抠图
 - [gary149/h3-game-sprites](https://github.com/gary149/h3-game-sprites)：Agent Skill：把 AI 生成视频转成 2D 游戏精灵表（以 MiniMax H3 为演员）
 - [VfxSmith](https://vfxsmith.com/)：面向 2D 游戏的 AI 像素特效工作室与远程 MCP 服务（`https://vfxsmith.com/mcp` + 官方 Skill）：内置 245 个 MIT 开源像素特效免费在线编辑，支持对话式 AI 生成与分层微调动画，导出透明 PNG 精灵表+JSON、GIF 及 Godot 4 / Unity 2D 工程包
+- [Seele AI](https://www.seeles.ai/)：对话式游戏开发工具，支持从描述生成可在浏览器中试玩的游戏，再通过对话调整玩法、关卡和资产，并发布试玩链接。提供免费额度和付费方案。
 - [JaySpiffy/GameAssetStudio](https://github.com/JaySpiffy/GameAssetStudio)：开源本地 2D 游戏资产生成工作室：角色精灵、Wan 2.2 四/八方向动画、47 格自动拼接瓦片、2D 法线贴图光照与游戏音频，可导出并实时同步到 Godot 4 或 Unity，并提供 126 个 MCP 工具
 
 ### Unity
