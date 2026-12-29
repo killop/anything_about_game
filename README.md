@@ -1340,6 +1340,7 @@ Table of Contents
 - [creature](http://creature.kestrelmoon.com/index.html)
 - [spritestudio](http://www.webtech.co.jp/spritestudio/)
 - [mixamo](https://www.mixamo.com/#/)
+- [Cosindra MotionSmith](https://cosindra.ai/motionsmith/free-animations) Library of over 1,300 character animations on the UE5 Manny skeleton as FBX, GLB or BVH, for Unreal, Unity, Godot and Blender (AI-generated); one take of each is free with an account, up to 5 a day, most other takes are paid
 
 #### GPU-Animation
 - [GPU-Skinning-Demo](https://github.com/Minghou-Lei/GPU-Skinning-Demo)
