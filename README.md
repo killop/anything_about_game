@@ -6462,6 +6462,7 @@ This tool not only lists ShaderCompiles, but also automatically creates ShaderVa
 - https://ihateregex.io/expr 正则表达式
 - https://github.com/Bowen7/regex-vis  Regex visualizer & editor
 - https://github.com/loonggg/DevMoneySharing 独立开发者赚钱经验分享
+- [Steam Game Release: Fee, Revenue Share, Payout](https://steamvaults.org/blog/steam-game-release-revenue-share) Steam 发行收入说明（英文，有中文版）：100 美元费用、分成档位、退款与税费扣除、结算时间，附三款游戏的公开数据和九组测算
 - https://www.toolnb.com  toolnb 
 - https://github.com/eastlakeside/awesome-productivity-cn
 - https://www.kwgg2020.com/
