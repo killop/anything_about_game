@@ -654,6 +654,7 @@ The full voice I/O stack, running locally on your machine.
 - [pluginagentmarketplace/custom-plugin-game-developer · game-design-theory](https://github.com/pluginagentmarketplace/custom-plugin-game-developer/tree/main/skills/game-design-theory)：玩法、难度与奖励设计 Skill，解决“能跑但不好玩”
 - [gamedev-skills/awesome-gamedev-agent-skills · game-feel](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/main/skills/disciplines/game-feel)：打击反馈、屏幕震动、音效等游戏手感 Skill
 - [CAUSAL FABRIC](https://www.agensi.io/bundles/causal-fabric-npc-simulation-emergent-narrative-design)：Paid agent-skill bundle for Claude Code, Cursor and Codex: NPC relationships, traits and memories, deterministic social simulation, and branching quests with persistent consequences
+- [Gamelooks](https://gamelooks.dev/connect)：为编程 Agent 提供真实游戏参考的 MCP 服务：5,867 款已发行游戏的界面、角色、地图、光照与配色拆解，另有 64 个带代码的 Three.js 效果。闭源；免费账号可搜索，完整内容需付费 Pro
 
 ### 2D-Game
 - [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge)：Agent Skill for generating 2D sprite sheets and map, transparent PNG frames, and animated GIFs from prompts
