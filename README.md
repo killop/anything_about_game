@@ -1239,6 +1239,7 @@ Table of Contents
 
 #### Texture-Tool
 * [Cascade Image Editor](https://github.com/ttddee/Cascade) - A node-based image editor with GPU-acceleration
+* [CreaseRay](https://roamloop.github.io/creaseray/#en) - Browser tool that turns a photo or OBJ into one PNG texture for a fixed-camera billboard spanning two angled walls.
 * [Pencil2D](https://www.pencil2d.org/) - An easy, intuitive tool to make 2D hand-drawn animations, the best way to visualize your story
 * [Inkscape](https://inkscape.org/) - Professional quality vector graphics softwar
 * [Imogen](https://github.com/CedricGuillemet/Imogen) - GPU Texture generator using dear imgui for UI
