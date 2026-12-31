@@ -2246,6 +2246,7 @@ UnityEngineIL2CPPUtilityClass only for 2022.2~2022.3
 
 #### Server-Monitoring
 - https://github.com/louislam/uptime-kuma A fancy self-hosted monitoring tool
+- [LogBrew](https://logbrew.co) - Application observability for game servers and clients with error tracking, structured logs, distributed traces, and metrics, MIT-licensed Unity, C++, Go, Rust, and .NET SDKs, a hosted MCP server, and a generous free tier with no card needed.
 #### Article
 - [multiplayer-networking-ebook](https://unity.com/cn/blog/multiplayer-networking-ebook)
 - [determinism-league-legends-implementation](https://technology.riotgames.com/news/determinism-league-legends-implementation)
