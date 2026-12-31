@@ -641,6 +641,7 @@ The full voice I/O stack, running locally on your machine.
 - [HKUDS/Game-Anything](https://github.com/HKUDS/Game-Anything)：用 AI 把想学的主题变成可玩互动游戏：寓教于乐的游戏化学习与浏览器游戏生成
 - [LumineResearch/Lumine2](https://github.com/LumineResearch/Lumine2)：开源通用游戏 Agent：看屏幕、用键鼠操作，像人一样自适应思考，可实时通关现代 3A，也能玩训练时未见过的游戏；基于 Qwen3.5-9B
 - [@FiniYang 的帖子](https://x.com/FiniYang/status/2124708834593952084)：从一张赵云立绘用 AI 手搓 3D 动作游戏《暗黑三国》的全流程教程：公开从单图绑骨到双端试玩的提示词，附首章试玩
+- [DSH Explore · AI 游戏在线试玩](https://dshapp.ai/gallery?channel=games&lang=zh)：在浏览器里试玩 AI 游戏，比较操控和失败反馈，再用单键游戏提示词模板设计自己的第一关。
 
 ### Game-Design
 - [WhiteTowerAI/ohmygame](https://github.com/WhiteTowerAI/ohmygame)：Your own one-person game studio. Everything you need to make games with AI, in one app. Bring your own key
