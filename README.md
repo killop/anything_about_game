@@ -1265,6 +1265,7 @@ Table of Contents
 - [hdrview](https://github.com/wkjarosz/hdrview) hdrview
 - [hdrihaven](https://hdrihaven.com/)
 - [SpriteSheetGen](https://spritesheetgen.com/sprite-sheet-cutter/) - Free in-browser sprite sheet cutter and packer that also writes TexturePacker JSON
+- [Origin Córdoba Sprite Sheet Maker](https://www.origincordoba.com/tools/sprite-sheet-maker) - Free in-browser tool that turns a GIF or video into a sprite sheet, finds the loop, removes the background and exports Godot 4, Unity and Phaser/PixiJS files
 * [texturepacker](https://www.codeandweb.com/texturepacker)
 * [spriteuv](https://www.spriteuv.com/)
 * [UnityPackedColor](https://github.com/Leopotam/UnityPackedColor) Packer for already packed textures at unity game engine - up to 3 times less space.
