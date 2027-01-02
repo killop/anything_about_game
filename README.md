@@ -3058,6 +3058,7 @@ A simple to use TCP and UDP networking library for .NET. Compatible with Unity
 * [Polycode](http://polycode.org) - Open-Source Framework for creating games in C++ (with Lua bindings).
 * [Rajawali](https://github.com/Rajawali/Rajawali) - Android OpenGL ES 2.0/3.0 Engine  :o2:
 * [Source](https://developer.valvesoftware.com/wiki/Main_Page) Valve's Flagship engine :free:
+* [Space3d](https://github.com/SpaceCorps/Space3d) - A Rust 3D game engine with a scene editor and wgpu rendering for desktop and web. :o2:
 * [Spring](http://springrts.com/) - A powerful free cross-platform RTS engine.
 * [Stingray](http://www.autodesk.com/products/stingray/) - 3D game engine and real-time rendering software :heavy_dollar_sign:
 * [Superpowers](https://sparklinlabs.itch.io/superpowers) - HTML5 Collaborative 2D/3D Game Maker
